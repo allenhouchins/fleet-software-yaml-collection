@@ -1,10 +1,10 @@
 # Fleet YAML Files Update Metadata
 
 ## Last Update
-- **Timestamp**: 2026-11-28 14:52:12 UTC
-- **GitHub Actions Run**: https://github.com/allenhouchins/fleet-software-yaml-collection/actions/runs/46156595069
-- **Total Files Generated**: 10728
-- **macOS Files**: 465
+- **Timestamp**: 2026-11-28 23:12:20 UTC
+- **GitHub Actions Run**: https://github.com/allenhouchins/fleet-software-yaml-collection/actions/runs/46200223612
+- **Total Files Generated**: 10727
+- **macOS Files**: 464
 - **Windows Files**: 10263
 
 ## Sources

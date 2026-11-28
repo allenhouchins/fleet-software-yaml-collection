@@ -1,11 +1,11 @@
 # Fleet YAML Files Generated from Homebrew Casks, Installomator, and WinGet
 
-Generated on: 2026-11-28 14:52:12 UTC
+Generated on: 2026-11-28 23:12:20 UTC
 
 ## Summary
 
-Total entries processed: 10728
-- macOS files: 465
+Total entries processed: 10727
+- macOS files: 464
 - Windows files: 10263
 
 ## Generated Files
@@ -3954,15 +3954,6 @@ Total entries processed: 10728
 - **File**: `vnc-server.yml`
 - **URL**: https://downloads.realvnc.com/download/file/vnc.files/VNC-Server-7.19.1-MacOSX-universal.pkg
 
-#### voicemod
-
-- **Source**: homebrew/installomator
-- **Name**: voicemod
-- **Description**: Generated from Homebrew cask or Installomator script
-- **Version**: 
-- **File**: `voicemod.yml`
-- **URL**: https://flagship-versions.voicemod.net/3.17.49/Voicemod_3.17.49-AppleSilicon.pkg
-
 #### warsaw
 
 - **Source**: homebrew/installomator
@@ -4791,7 +4782,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `a-sit-pdf-over.yml`
-- **URL**: https://technology.a-sit.at/wp-content/uploads/2026/03/PDF-Over-4.4.8.msi
+- **URL**: https://github.com/a-sit/PDF-Over/releases/download/pdf-over-4.4.9/PDF-Over-4.4.9.msi
 
 #### aahepburn-ragassistantforzotero
 
@@ -10146,7 +10137,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `anyvm-org-anyvm.yml`
-- **URL**: https://github.com/anyvm-org/anyvm/releases/download/v0.7.7/anyvm-windows-x64.exe
+- **URL**: https://github.com/anyvm-org/anyvm/releases/download/v0.7.8/anyvm-windows-x64.exe
 
 #### anywherelabs-dshdesktop
 
@@ -19047,7 +19038,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `chenming0v0-ompiui.yml`
-- **URL**: https://github.com/chenming0v0/OMPiUI/releases/download/v0.6.79/OMPiUI_0.6.79_x64-setup-lite.exe
+- **URL**: https://github.com/chenming0v0/OMPiUI/releases/download/v0.6.80/OMPiUI_0.6.80_x64-setup-lite.exe
 
 #### chenqi92-pierx
 
@@ -24195,7 +24186,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `deeix-ai-winc.yml`
-- **URL**: https://github.com/DEEIX-AI/Winc/releases/download/v0.1.970/Winc-0.1.970-windows-x64-setup.exe
+- **URL**: https://github.com/DEEIX-AI/Winc/releases/download/v0.2.0/Winc-0.2.0-windows-x64-setup.exe
 
 #### deep-symmetry-beat-link-trigger-preview
 
@@ -25824,7 +25815,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `diygod-pinky.yml`
-- **URL**: https://github.com/DIYgod/pinky/releases/download/v2026.1128.1/pinky-setup-2026.1128.1-amd64.exe
+- **URL**: https://github.com/DIYgod/pinky/releases/download/v2026.1128.4/pinky-setup-2026.1128.4-amd64.exe
 
 #### dj7nt-waveloggate
 
@@ -25941,7 +25932,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `dl1bz-deskhpsdr.yml`
-- **URL**: https://github.com/dl1bz/deskhpsdr/releases/download/2.8.14/Setup-deskHPSDR-2.8.14-win64.exe
+- **URL**: https://github.com/dl1bz/deskhpsdr/releases/download/2.8.15/Setup-deskHPSDR-2.8.15-win64.exe
 
 #### dlbroadfoot-bb
 
@@ -26508,7 +26499,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `dpsoftware-fireflyluciferin.yml`
-- **URL**: https://github.com/sblantipodi/firefly_luciferin/releases/download/v2.28.4/FireflyLuciferinSetup.exe
+- **URL**: https://github.com/sblantipodi/firefly_luciferin/releases/download/v3.0.0/FireflyLuciferinSetup.exe
 
 #### dr-noob-cpufetch
 
@@ -27021,7 +27012,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `duplicati-duplicati-canary.yml`
-- **URL**: https://github.com/duplicati/duplicati/releases/download/v2.4.1.103_canary_2026-11-20/duplicati-2.4.1.103_canary_2026-11-20-win-x64-gui.msi
+- **URL**: https://github.com/duplicati/duplicati/releases/download/v2.4.1.104_canary_2026-11-28/duplicati-2.4.1.104_canary_2026-11-28-win-x64-gui.msi
 
 #### duplicati-duplicati
 
@@ -36264,7 +36255,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `hadc188-reader.yml`
-- **URL**: https://github.com/hadc188/reader/releases/download/v1.6.8/Reader-v1.6.8-windows-x64-setup.exe
+- **URL**: https://github.com/hadc188/reader/releases/download/v1.6.9/Reader-v1.6.9-windows-x64-setup.exe
 
 #### hadolint-hadolint
 
@@ -38469,7 +38460,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `hyeon-bloom.yml`
-- **URL**: https://github.com/hyeon1035298/Bloom/releases/download/v1.6.1/BloomLauncher-win-Setup.exe
+- **URL**: https://github.com/hyeon1035298/Bloom/releases/download/v1.7.0/BloomLauncher-win-Setup.exe
 
 #### hyeonbungi-sync-ai-clis
 
@@ -44328,7 +44319,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kangfenmao-cherrystudio.yml`
-- **URL**: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.4/Cherry-Studio-2.2.4-win-x64-setup.exe
+- **URL**: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.5/Cherry-Studio-2.2.5-win-x64-setup.exe
 
 #### kanglin-rabbitremotecontrol
 
@@ -44796,7 +44787,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kde-kaidan.yml`
-- **URL**: https://cdn.kde.org/ci-builds/network/kaidan/master/windows/kaidan-master-7462-windows-cl-msvc2022-x86_64.exe
+- **URL**: https://cdn.kde.org/ci-builds/network/kaidan/master/windows/kaidan-master-7513-windows-cl-msvc2022-x86_64.exe
 
 #### kde-kalarm
 
@@ -49017,7 +49008,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `logic647-memorysql.yml`
-- **URL**: https://github.com/Logic647/MemorySQL/releases/download/v0.5.6/MemorySQL-Setup-0.5.6.exe
+- **URL**: https://github.com/Logic647/MemorySQL/releases/download/v0.7.10/MemorySQL-Setup-0.7.10.exe
 
 #### logifx-logifx
 
@@ -49809,7 +49800,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `lunarwerxs-sagethumbs2k.yml`
-- **URL**: https://github.com/LunarWerxs/SageThumbs-2k/releases/download/v5.2.1/SageThumbs2K-Setup-5.2.1.exe
+- **URL**: https://github.com/LunarWerxs/SageThumbs-2k/releases/download/v5.2.2/SageThumbs2K-Setup-5.2.2.exe
 
 #### lunasans-movieshelf
 
@@ -62355,7 +62346,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `newdee-keepane.yml`
-- **URL**: https://github.com/newdee/keepane/releases/download/v1.0.0/keepane-1.0.0-windows-x86_64.msi
+- **URL**: https://github.com/newdee/keepane/releases/download/v1.0.1/keepane-1.0.1-windows-x86_64.msi
 
 #### newdee-magpie
 
@@ -70653,7 +70644,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `primebuild-threadpilot.yml`
-- **URL**: https://github.com/PrimeBuild-pc/ThreadPilot/releases/download/v1.7.9/ThreadPilot_v1.7.9_Setup.exe
+- **URL**: https://github.com/PrimeBuild-pc/ThreadPilot/releases/download/v1.8.0/ThreadPilot_v1.8.0_Setup.exe
 
 #### primebuild-tweakhub
 
@@ -74271,7 +74262,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `rgdevment-tisty.yml`
-- **URL**: https://github.com/rgdevment/Tisty/releases/download/v1.51.0/tisty-installer-1.51.0-windows-x86_64.exe
+- **URL**: https://github.com/rgdevment/Tisty/releases/download/v1.51.1/tisty-installer-1.51.1-windows-x86_64.exe
 
 #### rhashsum-rusthashsum
 
@@ -75378,7 +75369,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `rorkai-asc.yml`
-- **URL**: https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.7.0/asc_7.7.0_windows_amd64.exe
+- **URL**: https://github.com/rorkai/App-Store-Connect-CLI/releases/download/7.8.0/asc_7.8.0_windows_amd64.exe
 
 #### roryok-poe-writer
 
@@ -77376,7 +77367,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sdcxb-codem.yml`
-- **URL**: https://github.com/sdcxb/codem/releases/download/v1.18.21/Codem_1.18.21_x64-setup.exe
+- **URL**: https://github.com/sdcxb/codem/releases/download/v1.18.22/Codem_1.18.22_x64-setup.exe
 
 #### sdods-sdods
 
@@ -79086,7 +79077,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `simplex-simplex-chat.yml`
-- **URL**: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-windows-x86_64.msi
+- **URL**: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-windows-x86_64.msi
 
 #### simplyca-typeless
 
@@ -80706,7 +80697,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sourcegraph-amp.yml`
-- **URL**: https://static.ampcode.com/cli/0.0.1795867242-g5fd9f7/amp-windows-x64-baseline.exe
+- **URL**: https://static.ampcode.com/cli/0.0.1795881634-gdb9f00/amp-windows-x64-baseline.exe
 
 #### southboundsoftware-matteshot
 
@@ -93009,7 +93000,7 @@ Total entries processed: 10728
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `wm94i-workreview.yml`
-- **URL**: https://github.com/wm94i/Work-Review/releases/download/v1.2.0/Work_Review_1.2.0_x64-setup.exe
+- **URL**: https://github.com/wm94i/Work-Review/releases/download/v1.2.1/Work_Review_1.2.1_x64-setup.exe
 
 #### wmwlwmwl-lumeterm
 
