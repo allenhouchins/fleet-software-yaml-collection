@@ -1,4 +1,4 @@
-url: https://desktop-app.ajax.systems/app_main/resources/downloads/windows64/AjaxMainSetup64.exe
+url: https://desktop-app.ajax.systems/app_main/setup/canary/release/windows64/AjaxMainSetup64.exe
 automatic_install: false
 self_service: false
 categories: []
