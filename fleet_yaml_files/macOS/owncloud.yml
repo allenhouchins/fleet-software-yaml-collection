@@ -1,4 +1,4 @@
-url: ${downloadPage}ownCloud-${appNewVersion}-x86_64.pkg
+url: https://download.owncloud.com/desktop/ownCloud/stable/7.1.1.19543/mac/ownCloud-7.1.1.19543-arm64.pkg
 automatic_install: false
 self_service: false
 categories: []

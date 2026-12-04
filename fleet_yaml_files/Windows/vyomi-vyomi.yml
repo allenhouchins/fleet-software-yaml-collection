@@ -1,4 +1,4 @@
-url: https://github.com/vyomi-cloud/appliance/releases/download/v3.0.45/vyomi-3.0.45-x64.msi
+url: https://github.com/vyomi-cloud/appliance/releases/download/v4.1.5/vyomi-4.1.5-x64.msi
 automatic_install: false
 self_service: false
 categories: []
