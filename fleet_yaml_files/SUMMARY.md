@@ -1,12 +1,12 @@
 # Fleet YAML Files Generated from Homebrew Casks, Installomator, and WinGet
 
-Generated on: 2026-12-05 23:41:46 UTC
+Generated on: 2026-12-06 14:58:31 UTC
 
 ## Summary
 
-Total entries processed: 10817
+Total entries processed: 10830
 - macOS files: 465
-- Windows files: 10352
+- Windows files: 10365
 
 ## Generated Files
 
@@ -235,7 +235,7 @@ Total entries processed: 10817
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `audioroute.yml`
-- **URL**: https://pub-ee5d9eb8d65945d1ba1716bc9ca61b0e.r2.dev/AudioRoute-1.3.1-signed.pkg
+- **URL**: https://pub-ee5d9eb8d65945d1ba1716bc9ca61b0e.r2.dev/AudioRoute-1.3.2-signed.pkg
 
 #### auto-subs
 
@@ -1945,7 +1945,7 @@ Total entries processed: 10817
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `lemonade-server.yml`
-- **URL**: https://github.com/lemonade-sdk/lemonade/releases/download/v2026.50.5/Lemonade-2026.50.5-Darwin.pkg
+- **URL**: https://github.com/lemonade-sdk/lemonade/releases/download/v2026.50.7/Lemonade-2026.50.7-Darwin.pkg
 
 #### libifd-cyberjack
 
@@ -3394,7 +3394,7 @@ Total entries processed: 10817
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `sfm.yml`
-- **URL**: https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7-Universal.pkg
+- **URL**: https://github.com/SagerNet/sing-box/releases/download/v1.14.8/SFM-1.14.8-Universal.pkg
 
 #### shade
 
@@ -3403,7 +3403,7 @@ Total entries processed: 10817
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `shade.yml`
-- **URL**: https://storage.googleapis.com/v2-public.shade.inc/releases/stable/mac/Shade-2.3.27-arm64.pkg
+- **URL**: https://storage.googleapis.com/v2-public.shade.inc/releases/stable/mac/Shade-2.3.29-arm64.pkg
 
 #### shutter-encoder
 
@@ -6764,6 +6764,15 @@ Total entries processed: 10817
 - **File**: `ais7896-hue-kyteshelf.yml`
 - **URL**: https://github.com/ais7896-hue/KyteShelf/releases/download/v1.4.5/KyteShelf_Setup_v1.4.5.exe
 
+#### ais7896-hue-kyteview
+
+- **Source**: winget
+- **Name**: ais7896-hue-kyteview
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `ais7896-hue-kyteview.yml`
+- **URL**: https://github.com/ais7896-hue/KyteView/releases/download/v1.5.3/KyteView_Setup_1.5.3.exe
+
 #### aislx-flamelauncher
 
 - **Source**: winget
@@ -6969,7 +6978,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `alanbulan-tunefree.yml`
-- **URL**: https://github.com/alanbulan/TuneFree/releases/download/v1.1.50/TuneFree_1.1.50_x64-setup.exe
+- **URL**: https://github.com/alanbulan/TuneFree/releases/download/v1.1.51/TuneFree_1.1.51_x64-setup.exe
 
 #### alanjhu-oxwueew
 
@@ -11001,7 +11010,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `artcraft-photocraft.yml`
-- **URL**: https://github.com/storytold/photocraft/releases/download/v0.23.1/photocraft-0.23.1-windows-x64.msi
+- **URL**: https://github.com/storytold/photocraft/releases/download/v0.24.1/photocraft-0.24.1-windows-x64.msi
 
 #### artcraft-soundcraft
 
@@ -11406,7 +11415,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `asterprivacy-astermail.yml`
-- **URL**: https://github.com/Aster-Privacy/Aster-Mail/releases/download/v1.4.95/Aster-Mail-x64-setup.exe
+- **URL**: https://github.com/Aster-Privacy/Aster-Mail/releases/download/v1.4.97/Aster-Mail-x64-setup.exe
 
 #### astrafoundry-arion
 
@@ -12396,7 +12405,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `axes4-axespdf.yml`
-- **URL**: https://www.axes4.com/_Resources/Persistent/3/1/3/8/3138460cb1c957e580d69dafebbefba13439461b/axesPDF.Setup.2.5.2.exe
+- **URL**: https://www.axes4.com/_Resources/Persistent/5/5/2/1/5521f9b35ec3f6e33822077abbc5d85c46333ced/axesPDF.Setup.2.5.3.exe
 
 #### axes4-axesslide
 
@@ -12531,7 +12540,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `axure-axurerp-11.yml`
-- **URL**: https://axure.cachefly.net/versions/11-0/AxureRP-Setup-4137.exe
+- **URL**: https://axure.cachefly.net/versions/11-0/AxureRP-Setup-4150.exe
 
 #### ayamim-awacut
 
@@ -16599,7 +16608,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `bostrot-wslmanager.yml`
-- **URL**: https://github.com/bostrot/wslmanager/releases/download/v2.7.0/wsl2-distro-manager-v2.7.0-setup.exe
+- **URL**: https://github.com/bostrot/wslmanager/releases/download/v2.8.0/wsl2-distro-manager-v2.8.0-setup.exe
 
 #### bosyun-boardmix-cn
 
@@ -17841,7 +17850,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `bytepioneer-ai-codexhost.yml`
-- **URL**: https://github.com/BytePioneer-AI/codex-host/releases/download/v0.36.0/codexhost-0.36.0-windows-x64.exe
+- **URL**: https://github.com/BytePioneer-AI/codex-host/releases/download/v0.37.0/codexhost-0.37.0-windows-x64.exe
 
 #### bytical-nerva
 
@@ -18005,15 +18014,6 @@ Total entries processed: 10817
 - **File**: `calibre-calibre.yml`
 - **URL**: https://download.calibre-ebook.com/9.9.0/calibre-64bit-9.9.0.msi
 
-#### calibrite-profiler
-
-- **Source**: winget
-- **Name**: calibrite-profiler
-- **Description**: Generated from WinGet repository
-- **Version**: 
-- **File**: `calibrite-profiler.yml`
-- **URL**: https://github.com/LUMESCA/calibrite-profiler-releases/releases/download/v2.0.0/calibrite-PROFILER-Setup-2.0.0.exe
-
 #### californiaalmonds-auricle
 
 - **Source**: winget
@@ -18084,7 +18084,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `can1357-oh-my-pi.yml`
-- **URL**: https://github.com/can1357/oh-my-pi/releases/download/v19.4.5/omp-windows-x64.exe
+- **URL**: https://github.com/can1357/oh-my-pi/releases/download/v19.4.6/omp-windows-x64.exe
 
 #### candycreamalgorithm-kanatomell
 
@@ -19137,7 +19137,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `chenming0v0-ompiui.yml`
-- **URL**: https://github.com/chenming0v0/OMPiUI/releases/download/v0.6.86/OMPiUI_0.6.86_x64-setup-lite.exe
+- **URL**: https://github.com/chenming0v0/OMPiUI/releases/download/v0.6.87/OMPiUI_0.6.87_x64-setup-lite.exe
 
 #### chenqi92-pierx
 
@@ -19866,7 +19866,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `cita-777-metapi.yml`
-- **URL**: https://github.com/cita-777/metapi/releases/download/v1.3.1/metapi-1.3.1-win-x64.exe
+- **URL**: https://github.com/cita-777/metapi/releases/download/v1.4.0/metapi-1.4.0-win-x64.exe
 
 #### citadel5-jp-gs-base
 
@@ -20730,7 +20730,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `codeium-windsurf.yml`
-- **URL**: https://windsurf-stable.codeiumdata.com/win32-x64-user/stable/37875ab7ce1e905092aec1eeb40198d22417fee3-7b0d0aa80610ce183564bd66dae8cdc3/DevinUserSetup-x64-3.16.16.exe
+- **URL**: https://windsurf-stable.codeiumdata.com/win32-x64-user/stable/75828d707425c83ac9e1d740c8acc55c015af069-60c851a296b5a283abe27ae9c9dac276/DevinUserSetup-x64-3.16.11.exe
 
 #### codelerity-netbeans
 
@@ -23988,7 +23988,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `davidengelhart-termpolis.yml`
-- **URL**: https://github.com/codedev-david/termpolis/releases/download/v1.63.5/Termpolis.Setup.1.63.5.exe
+- **URL**: https://github.com/codedev-david/termpolis/releases/download/v1.64.0/Termpolis.Setup.1.64.0.exe
 
 #### davidlago-lakedb
 
@@ -24213,7 +24213,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `dbmobile-resonance.yml`
-- **URL**: https://github.com/db-mobile/resonance/releases/download/v3.6.5/Resonance_3.6.5_x64-setup.exe
+- **URL**: https://github.com/db-mobile/resonance/releases/download/v3.6.6/Resonance_3.6.6_x64-setup.exe
 
 #### dbrgn-tealdeer
 
@@ -25376,6 +25376,15 @@ Total entries processed: 10817
 - **File**: `differentai-openwork.yml`
 - **URL**: https://github.com/different-ai/openwork/releases/download/v0.9.3/openwork-desktop-windows-x64.msi
 
+#### diffusionstudio-editor
+
+- **Source**: winget
+- **Name**: diffusionstudio-editor
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `diffusionstudio-editor.yml`
+- **URL**: https://github.com/diffusionstudio/editor/releases/download/v0.209.0/Diffusion-Studio-x64-Setup.exe
+
 #### dig-pwautologin
 
 - **Source**: winget
@@ -25806,7 +25815,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `discwright-discwright.yml`
-- **URL**: https://github.com/lazardjokovic/discwright/releases/download/v2.0.6/DiscWright-2.0.6-setup.exe
+- **URL**: https://github.com/lazardjokovic/discwright/releases/download/v2.0.7/DiscWright-2.0.7-setup.exe
 
 #### disig-desktopsigner
 
@@ -25923,7 +25932,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `dividebysandwich-sdroxide.yml`
-- **URL**: https://github.com/dividebysandwich/sdroxide/releases/download/v1.8.0/sdroxide-v1.8.0-windows-x86_64.msi
+- **URL**: https://github.com/dividebysandwich/sdroxide/releases/download/v1.8.1/sdroxide-v1.8.1-windows-x86_64.msi
 
 #### dividebysandwich-sparkplayer
 
@@ -26004,7 +26013,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `diygod-pinky.yml`
-- **URL**: https://github.com/DIYgod/pinky/releases/download/v2026.1206.4/pinky-setup-2026.1206.4-amd64.exe
+- **URL**: https://github.com/DIYgod/pinky/releases/download/v2026.1206.7/pinky-setup-2026.1206.7-amd64.exe
 
 #### dj7nt-waveloggate
 
@@ -26634,7 +26643,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `doublonestudios-glucose.yml`
-- **URL**: https://github.com/rudi-q/glucose_media_player/releases/download/v4.1.0/Glucose_4.1.0_x64-setup.exe
+- **URL**: https://github.com/rudi-q/glucose_media_player/releases/download/v4.1.1/Glucose_4.1.1_x64-setup.exe
 
 #### doxie-doxie
 
@@ -29253,7 +29262,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `enter-tainer-typstyle.yml`
-- **URL**: https://github.com/typstyle-rs/typstyle/releases/download/v0.15.3/typstyle-x86_64-pc-windows-msvc.exe
+- **URL**: https://github.com/typstyle-rs/typstyle/releases/download/v0.15.4/typstyle-x86_64-pc-windows-msvc.exe
 
 #### entropiq-agent
 
@@ -29478,7 +29487,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `equicord-equibop.yml`
-- **URL**: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-Setup-3.3.4.exe
+- **URL**: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-Setup-3.3.6.exe
 
 #### equicord-equilotl
 
@@ -32205,7 +32214,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `folge-folge.yml`
-- **URL**: https://cdn.folge.me/Folge-1.41.0.exe
+- **URL**: https://cdn.folge.me/Folge-1.42.0.exe
 
 #### fomovet-clipkeep
 
@@ -35238,7 +35247,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `google-chrome-canary.yml`
-- **URL**: https://dl.google.com/release2/chrome/g6qq6qqdshjoyjay7ko4j3k37q_161.0.8202.0/161.0.8202.0_chrome_installer_uncompressed.exe
+- **URL**: https://dl.google.com/release2/chrome/accsskp7aggylcwx63wkyqfz7kna_161.0.8204.0/161.0.8204.0_chrome_installer_uncompressed.exe
 
 #### google-chrome-dev-exe
 
@@ -37983,7 +37992,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `holographichat-yaeachievement.yml`
-- **URL**: https://github.com/HolographicHat/Yae/releases/download/5.9.0/YaeAchievement.exe
+- **URL**: https://github.com/HolographicHat/Yae/releases/download/5.9.3/YaeAchievement.exe
 
 #### holyphp-holyphp
 
@@ -38037,7 +38046,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `hoornet-vega.yml`
-- **URL**: https://github.com/hoornet/vega/releases/download/v0.16.4/Vega_0.16.4_x64-setup.exe
+- **URL**: https://github.com/hoornet/vega/releases/download/v0.17.1/Vega_0.17.1_x64-setup.exe
 
 #### hoppscotch-agent
 
@@ -38730,7 +38739,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `hyeon-bloom.yml`
-- **URL**: https://github.com/hyeon1035298/Bloom/releases/download/v1.7.0/BloomLauncher-win-Setup.exe
+- **URL**: https://github.com/hyeon1035298/Bloom/releases/download/v1.9.0/BloomLauncher-win-Setup.exe
 
 #### hyeonbungi-sync-ai-clis
 
@@ -39774,7 +39783,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `imfeh2-pinote.yml`
-- **URL**: https://github.com/imfeh2/pinote/releases/download/v0.7.3/Pinote_0.7.3_x64_en-US.msi
+- **URL**: https://github.com/imfeh2/pinote/releases/download/v0.7.4/Pinote_0.7.4_x64_en-US.msi
 
 #### iminetsoft-darkswitcher
 
@@ -42294,7 +42303,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `jcardama-leopardwm.yml`
-- **URL**: https://github.com/jcardama/LeopardWM/releases/download/v0.4.2/LeopardWM-0.4.2-x86_64.msi
+- **URL**: https://github.com/jcardama/LeopardWM/releases/download/v0.4.3/LeopardWM-0.4.3-x86_64.msi
 
 #### jcv8000-codex
 
@@ -44141,6 +44150,15 @@ Total entries processed: 10817
 - **File**: `julianmb-openwinsidecar.yml`
 - **URL**: https://github.com/julianmb/OpenWinSidecar/releases/download/v0.2.0/OpenWinSidecar-Setup-0.2.0.exe
 
+#### julienblanchon-xivly
+
+- **Source**: winget
+- **Name**: julienblanchon-xivly
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `julienblanchon-xivly.yml`
+- **URL**: https://github.com/julien-blanchon/xivly/releases/download/v0.5.0/Xivly_0.5.0_x64-setup.exe
+
 #### julienmoreau-mathis-babylonjseditor
 
 - **Source**: winget
@@ -44814,7 +44832,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kawayiyokami-p-ai.yml`
-- **URL**: https://github.com/kawayiYokami/P-ai/releases/download/v0.99.6/P-ai_0.99.6_x64-setup.exe
+- **URL**: https://github.com/kawayiYokami/P-ai/releases/download/v0.99.7/P-ai_0.99.7_x64-setup.exe
 
 #### kay-ou-simtradedesk
 
@@ -45669,7 +45687,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kde-tellico.yml`
-- **URL**: https://cdn.kde.org/ci-builds/office/tellico/4.3/windows/tellico-4.3-2397-windows-cl-msvc2022-x86_64.exe
+- **URL**: https://cdn.kde.org/ci-builds/office/tellico/4.3/windows/tellico-4.3-2400-windows-cl-msvc2022-x86_64.exe
 
 #### kde-tokodon
 
@@ -45849,7 +45867,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kellyelton-max-backup.yml`
-- **URL**: https://github.com/kellyelton/MaxBackup/releases/download/0.2.34/Max.Installer.Package.msi
+- **URL**: https://github.com/kellyelton/MaxBackup/releases/download/0.2.36/Max.Installer.Package.msi
 
 #### kellylford-quickmail
 
@@ -47559,7 +47577,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `lacymorrow-crossover.yml`
-- **URL**: https://github.com/lacymorrow/crossover/releases/download/v3.4.11/CrossOver-3.4.11.exe
+- **URL**: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13.exe
 
 #### ladislavfoldyna-qlog
 
@@ -47568,7 +47586,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `ladislavfoldyna-qlog.yml`
-- **URL**: https://github.com/foldynl/QLog/releases/download/v0.54.2/QLog-0.54.2-x86_64.exe
+- **URL**: https://github.com/foldynl/QLog/releases/download/v0.55.0/QLog-0.55.0-1-x86_64.exe
 
 #### lafabriknumerique-voxcut
 
@@ -47919,7 +47937,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `lbjlaq-antigravitytools.yml`
-- **URL**: https://github.com/lbjlaq/Antigravity-Manager/releases/download/v5.0.4/Antigravity.Tools_5.0.4_x64-setup.exe
+- **URL**: https://github.com/lbjlaq/Antigravity-Manager/releases/download/v5.0.6/Antigravity.Tools_5.0.6_x64-setup.exe
 
 #### lbry-lbry
 
@@ -47964,7 +47982,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `learningdog1-commandcodegomanager.yml`
-- **URL**: https://github.com/learningdog1/CommandCodeGo-manager/releases/download/v0.2.16/CommandCodeGo.Manager-Setup-0.2.16-x64.exe
+- **URL**: https://github.com/learningdog1/CommandCodeGo-manager/releases/download/v0.2.17/CommandCodeGo.Manager-Setup-0.2.17-x64.exe
 
 #### learnpulse-screenpresso
 
@@ -48001,6 +48019,15 @@ Total entries processed: 10817
 - **Version**: 
 - **File**: `ledgerhq-ledgerlive.yml`
 - **URL**: https://download.live.ledger.com/ledger-live-desktop-4.8.0-win-x64.exe
+
+#### leeornahum-diffscroll
+
+- **Source**: winget
+- **Name**: leeornahum-diffscroll
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `leeornahum-diffscroll.yml`
+- **URL**: https://github.com/LeeorNahum/Diffscroll-Releases/releases/download/v1.5.1/Diffscroll-v1.5.1-windows-x86_64-setup.exe
 
 #### leezer3-openbve
 
@@ -48135,7 +48162,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `lemueldls-typbase.yml`
-- **URL**: https://github.com/lemueldls/typbase/releases/download/typbase-v0.5.5/Typbase_0.5.5_x64.exe
+- **URL**: https://github.com/lemueldls/typbase/releases/download/typbase-v0.6.0/Typbase_0.6.0_x64.exe
 
 #### lencx-chatgpt
 
@@ -48792,7 +48819,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `lingcore-winshun.yml`
-- **URL**: https://github.com/LingCore/WinShun/releases/download/v0.69.0/WinShun-0.69.0-x64-offline-setup.exe
+- **URL**: https://github.com/LingCore/WinShun/releases/download/v0.70.1/WinShun-0.70.1-x64-offline-setup.exe
 
 #### lingitas-lingdys4
 
@@ -49945,6 +49972,15 @@ Total entries processed: 10817
 - **Version**: 
 - **File**: `luapp-todo.yml`
 - **URL**: https://github.com/luapp/ToDo/releases/download/v1.0.0/To-Do-Setup-1.0.0.exe
+
+#### lucanepa-openbeach
+
+- **Source**: winget
+- **Name**: lucanepa-openbeach
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `lucanepa-openbeach.yml`
+- **URL**: https://github.com/Lucanepa/openvolley/releases/download/beach-desktop-v26.11.0/OpenBeach_26.11.0_x64-setup.exe
 
 #### lucanepa-openvolley
 
@@ -51123,7 +51159,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `maotoumao-musicfree.yml`
-- **URL**: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-win32-x64-setup.exe
+- **URL**: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-win32-x64-setup.exe
 
 #### mapillary-mapillarytools
 
@@ -51411,7 +51447,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `markpilot-markpilot.yml`
-- **URL**: https://github.com/ltmroberthk915/markpilot/releases/download/v3.8.0/markpilot-Setup-3.8.0.exe
+- **URL**: https://github.com/ltmroberthk915/markpilot/releases/download/v3.8.2/markpilot-Setup-3.8.2.exe
 
 #### marktext-marktext
 
@@ -56730,7 +56766,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mouseww-prometheus.yml`
-- **URL**: https://github.com/Mouseww/Bambao/releases/download/v0.40.0/Bambao_0.40.0_x64-setup.exe
+- **URL**: https://github.com/Mouseww/Bambao/releases/download/v0.42.0/Bambao_0.42.0_x64-setup.exe
 
 #### movavi-movaviacademic
 
@@ -56919,7 +56955,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-be.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/be/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/be/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-bg
 
@@ -58071,7 +58107,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-be.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/be/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/be/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-bg
 
@@ -58089,7 +58125,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-bn.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/bn/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/bn/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-br
 
@@ -58737,7 +58773,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-sk.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/sk/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/sk/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-skr
 
@@ -58809,7 +58845,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-ta.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/ta/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/ta/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-te
 
@@ -58827,7 +58863,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-tg.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/tg/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/tg/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-th
 
@@ -58836,7 +58872,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-th.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/th/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/th/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-tl
 
@@ -58845,7 +58881,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-tl.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/tl/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/tl/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-tr
 
@@ -58854,7 +58890,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-tr.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/tr/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/tr/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-trs
 
@@ -58863,7 +58899,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-trs.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/trs/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/trs/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-uk
 
@@ -58872,7 +58908,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-uk.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/uk/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/uk/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-ur
 
@@ -58881,7 +58917,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-ur.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/ur/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/ur/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-uz
 
@@ -58890,7 +58926,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-uz.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/uz/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/uz/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-vi
 
@@ -58899,7 +58935,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-vi.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/vi/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/vi/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-xh
 
@@ -58908,7 +58944,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-xh.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/xh/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/xh/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-zh-cn
 
@@ -58917,7 +58953,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-zh-cn.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/zh-CN/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/zh-CN/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr-zh-tw
 
@@ -58926,7 +58962,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-esr-zh-tw.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.7.0esr/win64/zh-TW/Firefox%20Setup%20153.7.0esr.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/win64/zh-TW/Firefox%20Setup%20153.8.0esr.exe
 
 #### mozilla-firefox-esr
 
@@ -58962,7 +58998,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-fa.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/fa/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/fa/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-ff
 
@@ -59025,7 +59061,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-gd.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/gd/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/gd/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-gl
 
@@ -59097,7 +59133,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-hu.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/hu/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/hu/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-hy-am
 
@@ -59133,7 +59169,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-is.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/is/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/is/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-it
 
@@ -59142,7 +59178,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-it.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/it/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/it/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-ja
 
@@ -59151,7 +59187,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-ja.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/ja/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/ja/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-ka
 
@@ -59160,7 +59196,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-ka.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/ka/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/ka/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-kab
 
@@ -59169,7 +59205,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-kab.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/kab/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/kab/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-kk
 
@@ -59187,7 +59223,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-km.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/km/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/km/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-kn
 
@@ -59196,7 +59232,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-kn.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/kn/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/kn/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-ko
 
@@ -59214,7 +59250,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-lij.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/lij/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/lij/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-lt
 
@@ -59223,7 +59259,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-lt.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/lt/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/lt/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-lv
 
@@ -59232,7 +59268,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-lv.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/lv/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/lv/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-mk
 
@@ -59241,7 +59277,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-mk.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/mk/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/mk/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-mr
 
@@ -59250,7 +59286,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-mr.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/mr/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/mr/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-ms
 
@@ -59259,7 +59295,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-ms.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/ms/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/ms/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-my
 
@@ -59268,7 +59304,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-my.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/my/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/my/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-nb-no
 
@@ -59277,7 +59313,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-nb-no.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/nb-NO/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/nb-NO/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-ne-np
 
@@ -59286,7 +59322,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-ne-np.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/ne-NP/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/ne-NP/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-nl
 
@@ -59295,7 +59331,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-nl.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/nl/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/nl/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-nn-no
 
@@ -59304,7 +59340,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-nn-no.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/nn-NO/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/nn-NO/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-oc
 
@@ -59313,7 +59349,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-oc.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/oc/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/oc/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-pa-in
 
@@ -59322,7 +59358,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-pa-in.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/pa-IN/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/pa-IN/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-pl
 
@@ -59331,7 +59367,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-pl.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/pl/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/pl/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-pt-br
 
@@ -59349,7 +59385,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-pt-pt.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/pt-PT/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/pt-PT/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-rm
 
@@ -59358,7 +59394,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-rm.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/rm/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/rm/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-ro
 
@@ -59367,7 +59403,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-ro.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/ro/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/ro/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-ru
 
@@ -59376,7 +59412,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-ru.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/ru/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/ru/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-sc
 
@@ -59394,7 +59430,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-sco.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/sco/Firefox%20Setup%20161.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/sco/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-si
 
@@ -59403,7 +59439,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-si.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/si/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/si/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-sk
 
@@ -59565,7 +59601,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-vi.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/vi/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/vi/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-xh
 
@@ -59583,7 +59619,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-firefox-zh-cn.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/zh-CN/Firefox%20Setup%20160.0.1.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/zh-CN/Firefox%20Setup%20161.0.1.exe
 
 #### mozilla-firefox-zh-tw
 
@@ -59655,7 +59691,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mozilla-thunderbird-ast.yml`
-- **URL**: https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/160.0/win64/ast/Thunderbird%20Setup%20160.0.exe
+- **URL**: https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/161.0/win64/ast/Thunderbird%20Setup%20161.0.exe
 
 #### mozilla-thunderbird-be
 
@@ -62573,6 +62609,15 @@ Total entries processed: 10817
 - **File**: `netsdk-s3browser.yml`
 - **URL**: https://s3browser.com/download/s3browser-13-6-9.exe
 
+#### netsecwall-netsecwall
+
+- **Source**: winget
+- **Name**: netsecwall-netsecwall
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `netsecwall-netsecwall.yml`
+- **URL**: https://netsecwall.com/api/v1/download/NetSecWall-1.2.1-Setup.exe
+
 #### netsentinel-netsentinel
 
 - **Source**: winget
@@ -62680,6 +62725,15 @@ Total entries processed: 10817
 - **Version**: 
 - **File**: `neuronworkspace-neuron.yml`
 - **URL**: https://github.com/neuron-workspace/Neuron/releases/download/v0.5.0/Neuron-0.5.0-win-x64.exe
+
+#### neurosquad-neurosquad
+
+- **Source**: winget
+- **Name**: neurosquad-neurosquad
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `neurosquad-neurosquad.yml`
+- **URL**: https://github.com/glmn-ai/neurosquad-releases/releases/download/v0.1.281/NeuroSquad-Setup.exe
 
 #### neux-onemark
 
@@ -62958,7 +63012,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `nexttrace-nexttrace-core.yml`
-- **URL**: https://github.com/nxtrace/NTrace-core/releases/download/v1.7.6/nexttrace_windows_amd64.exe
+- **URL**: https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace_windows_amd64.exe
 
 #### nexttrace-nexttrace-tiny
 
@@ -67179,7 +67233,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `opera-opera-dev.yml`
-- **URL**: https://get.geo.opera.com/pub/opera-developer/141.0.6087.0/win/Opera_Developer_141.0.6087.0_Setup_x64.exe
+- **URL**: https://get.geo.opera.com/pub/opera-developer/142.0.6095.0/win/Opera_Developer_142.0.6095.0_Setup_x64.exe
 
 #### opera-opera
 
@@ -69791,15 +69845,6 @@ Total entries processed: 10817
 - **File**: `pizi-scrcpygui.yml`
 - **URL**: https://github.com/pizi-0/flutter-scrcpygui/releases/download/1.4.2/scrcpygui-1.4.2-win.exe
 
-#### pizzaboxer-bloxstrap
-
-- **Source**: winget
-- **Name**: pizzaboxer-bloxstrap
-- **Description**: Generated from WinGet repository
-- **Version**: 
-- **File**: `pizzaboxer-bloxstrap.yml`
-- **URL**: https://github.com/bloxstraplabs/bloxstrap/releases/download/v2.9.1/Bloxstrap-v2.9.1.exe
-
 #### pjo2-tftpd64
 
 - **Source**: winget
@@ -70608,7 +70653,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `postgresql-postgresql-18.yml`
-- **URL**: https://get.enterprisedb.com/postgresql/postgresql-18.7-2-windows-x64.exe
+- **URL**: https://get.enterprisedb.com/postgresql/postgresql-18.7-3-windows-x64.exe
 
 #### postgresql-postgresql-9
 
@@ -71454,7 +71499,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `projectteamforyou-windowlayout.yml`
-- **URL**: https://dl.windowlayout.com/v1.3.0/WindowLayout-1.3.0-setup-x64.exe
+- **URL**: https://dl.windowlayout.com/v1.14.0/WindowLayout-1.14.0-setup-x64.exe
 
 #### projectvid-viddl
 
@@ -72480,7 +72525,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `qfw66-xiugoutv.yml`
-- **URL**: https://github.com/qfw66/xiugou-tv/releases/download/v1.4.0/xiugou-tv-windows-x64-v1.4.0-setup.exe
+- **URL**: https://github.com/qfw66/xiugou-tv/releases/download/v1.4.1/xiugou-tv-windows-x64-v1.4.1-setup.exe
 
 #### qgis-qfield
 
@@ -72561,7 +72606,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `qingfeng-heyboxchat.yml`
-- **URL**: https://macc.max-c.com/chat/pc/chat_installer_x64_new_1.63.0.1590.exe
+- **URL**: https://macc.max-c.com/chat/pc/chat_installer_x64_new_1.64.0.1602.exe
 
 #### qingfeng-heyboxwow
 
@@ -72786,7 +72831,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `qpdf-qpdf.yml`
-- **URL**: https://github.com/qpdf/qpdf/releases/download/v12.4.2/qpdf-12.4.2-msvc64.exe
+- **URL**: https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-msvc64.exe
 
 #### qqrm-brightwheel
 
@@ -74595,7 +74640,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `responsively-responsivelyapp.yml`
-- **URL**: https://github.com/responsively-org/responsively-app-releases/releases/download/v1.3.0/ResponsivelyApp-Setup-1.3.0.exe
+- **URL**: https://github.com/responsively-org/responsively-app-releases/releases/download/v2.0.0/ResponsivelyApp-Setup-2.0.0.exe
 
 #### restapia-restapiadesktop
 
@@ -75522,7 +75567,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `robertg761-hadesktopwidget.yml`
-- **URL**: https://github.com/Robertg761/HA-Desktop-Widget/releases/download/v4.0.2/HA-Desktop-Widget-4.0.2-win-x64-Setup.exe
+- **URL**: https://github.com/Robertg761/HA-Desktop-Widget/releases/download/v4.2.1/HA-Desktop-Widget-4.2.1-win-x64-Setup.exe
 
 #### robertob-sussurroia
 
@@ -77907,7 +77952,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sculptforge-sculptforge.yml`
-- **URL**: https://github.com/islandmed/SculptForge/releases/download/v0.15.6/SculptForge-0.15.6-windows-x86_64.exe
+- **URL**: https://github.com/islandmed/SculptForge/releases/download/v0.15.8/SculptForge-0.15.8-windows-x86_64.exe
 
 #### scursel-avisodereinicio
 
@@ -78609,7 +78654,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `servo-servo-nightly.yml`
-- **URL**: https://github.com/servo/servo-nightly-builds/releases/download/2026-12-04/servo-x86_64-windows-msvc.exe
+- **URL**: https://github.com/servo/servo-nightly-builds/releases/download/2026-12-05/servo-x86_64-windows-msvc.exe
 
 #### servo-servo
 
@@ -78762,7 +78807,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `shade-shade.yml`
-- **URL**: https://storage.googleapis.com/v2-public.shade.inc/releases/stable/win/Shade%20Setup%202.3.27.exe
+- **URL**: https://storage.googleapis.com/v2-public.shade.inc/releases/stable/win/Shade%20Setup%202.3.29.exe
 
 #### shadijhade-glint
 
@@ -79140,7 +79185,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `shreyam1008-dbterm.yml`
-- **URL**: https://github.com/shreyam1008/dbterm/releases/download/v0.11.2/dbterm-windows-amd64.exe
+- **URL**: https://github.com/shreyam1008/dbterm/releases/download/v0.13.0/dbterm-windows-amd64.exe
 
 #### shreyamadhikari-markpad
 
@@ -80024,6 +80069,15 @@ Total entries processed: 10817
 - **File**: `slik-subversion.yml`
 - **URL**: https://github.com/AmpScm/SharpSvn/releases/download/SlikSVN-1.14.5.2/Slik-Subversion-1.14.5.2-x64.msi
 
+#### slimess-slimess
+
+- **Source**: winget
+- **Name**: slimess-slimess
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `slimess-slimess.yml`
+- **URL**: https://github.com/SlimeSS9hang/SlimeSS/releases/download/v1.1.0/SlimeSS-Setup-1.1.exe
+
 #### slite-slite
 
 - **Source**: winget
@@ -80402,6 +80456,15 @@ Total entries processed: 10817
 - **File**: `snipegrouplimited-snipe.yml`
 - **URL**: https://github.com/snipe-browser/scoop-bucket/releases/download/v140.0.7339.129/SnipeBrowser-140.0.7339.129-win-x64-setup.exe
 
+#### snipocket-snipocket
+
+- **Source**: winget
+- **Name**: snipocket-snipocket
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `snipocket-snipocket.yml`
+- **URL**: https://snipocket.com/download/Snipocket-Setup-1.1.1.exe
+
 #### sniptool-sniptool
 
 - **Source**: winget
@@ -80418,7 +80481,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `snlperstripes-claudeaccountswitcher.yml`
-- **URL**: https://github.com/SnlperStripes/claude-account-switcher/releases/download/v0.6.0/claude-account-switcher-windows-amd64.exe
+- **URL**: https://github.com/SnlperStripes/claude-account-switcher/releases/download/v0.7.0/claude-account-switcher-windows-amd64.exe
 
 #### snoopwpf-snoop
 
@@ -80490,7 +80553,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `snowmint-fluentscrobbler.yml`
-- **URL**: https://github.com/snw-mint/fluent-scrobbler/releases/download/v1.4/FluentScrobbler-Setup-x64.exe
+- **URL**: https://github.com/snw-mint/fluent-scrobbler/releases/download/v2.0/FluentScrobbler-Setup-x64.exe
 
 #### snyk-snyk
 
@@ -80544,7 +80607,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sodahub-org-sodam.yml`
-- **URL**: https://github.com/sodahub-org/sodam/releases/download/v0.4.2/sodam-0.4.2-windows-x64-setup.exe
+- **URL**: https://github.com/sodahub-org/sodam/releases/download/v0.4.3/sodam-0.4.3-windows-x64-setup.exe
 
 #### soft64-fr-canscan
 
@@ -81327,7 +81390,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sourcegraph-amp.yml`
-- **URL**: https://static.ampcode.com/cli/0.0.1796500835-g20916d/amp-windows-x64-baseline.exe
+- **URL**: https://static.ampcode.com/cli/0.0.1796558439-gea6091/amp-windows-x64-baseline.exe
 
 #### southboundsoftware-matteshot
 
@@ -82047,7 +82110,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `stack-cairn-k-brain.yml`
-- **URL**: https://github.com/Stack-Cairn/K-brain/releases/download/v0.107.53/k-brain-windows-x64.exe
+- **URL**: https://github.com/Stack-Cairn/K-brain/releases/download/v0.107.54/k-brain-windows-x64.exe
 
 #### stack-cairn-liveagent
 
@@ -82704,7 +82767,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `stevethekiller-killernotes.yml`
-- **URL**: https://github.com/SteveTheKiller/KillerNotes/releases/download/v1.8.0/KillerNotes.exe
+- **URL**: https://github.com/SteveTheKiller/KillerNotes/releases/download/v1.8.1/KillerNotes.exe
 
 #### stevethekiller-killerpdf
 
@@ -83309,6 +83372,15 @@ Total entries processed: 10817
 - **File**: `sudo0015-lexis.yml`
 - **URL**: https://github.com/sudo0015/Lexis/releases/download/v2.1.1/Lexis.exe
 
+#### sudorahman-ultraexplorer
+
+- **Source**: winget
+- **Name**: sudorahman-ultraexplorer
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `sudorahman-ultraexplorer.yml`
+- **URL**: https://github.com/Sudo-Rahman/UltraExplorer-Releases/releases/download/v1.0.4/UltraExplorer_1.0.4_Windows_x64.exe
+
 #### sufone-qawl
 
 - **Source**: winget
@@ -83406,7 +83478,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `summay-sunsama.yml`
-- **URL**: https://download.todesktop.com/2003096gmmnl0g1/Sunsama%20Setup%203.5.7%20-%20Build%202611250p0w2s765-x64.exe
+- **URL**: https://download.todesktop.com/2003096gmmnl0g1/Sunsama%20Setup%203.5.8%20-%20Build%20261129cksixpawj-x64.exe
 
 #### summit-actionsmonitor
 
@@ -83451,7 +83523,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sunjary-netassistant.yml`
-- **URL**: https://github.com/SunJary/NetAssistant/releases/download/v1.5.1/netassistant-windows-x86_64-setup.exe
+- **URL**: https://github.com/SunJary/NetAssistant/releases/download/v1.5.2/netassistant-windows-x86_64-setup.exe
 
 #### sunuuc-mpv-animefusion
 
@@ -84918,7 +84990,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `tashfeenahmed-freellmapi.yml`
-- **URL**: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.66/FreeLLMAPI-Setup-0.16.66.exe
+- **URL**: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.67/FreeLLMAPI-Setup-0.16.67.exe
 
 #### taskcade-taskade
 
@@ -85449,7 +85521,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `techsmith-snagit-2025.yml`
-- **URL**: https://download.techsmith.com/snagit/releases/2541/snagit.exe
+- **URL**: https://download.techsmith.com/snagit/releases/2550/snagit.exe
 
 #### techsmith-snagit-2026
 
@@ -86071,6 +86143,15 @@ Total entries processed: 10817
 - **Version**: 
 - **File**: `tenpi-waifu2xgui.yml`
 - **URL**: https://github.com/Moebits/Waifu2x-GUI/releases/download/v0.5.1/Waifu2x-GUI-Setup-0.5.1.exe
+
+#### tented-tented
+
+- **Source**: winget
+- **Name**: tented-tented
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `tented-tented.yml`
+- **URL**: https://github.com/tented-app/tented-releases/releases/download/v0.2.0/Tented_0.2.0_x64-setup.exe
 
 #### tenzenstudio-photonstudio
 
@@ -86972,6 +87053,15 @@ Total entries processed: 10817
 - **File**: `thinkingmansoftware-dimension4.yml`
 - **URL**: http://thinkman.com/dimension4/d4time531.msi
 
+#### thinkscape-zeedrive
+
+- **Source**: winget
+- **Name**: thinkscape-zeedrive
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `thinkscape-zeedrive.yml`
+- **URL**: https://thinkscapestorage.blob.core.windows.net/zeedrive/Version-68.19.0.0/ZeeDrive.msi
+
 #### thinkwatchproject-thinkwatchlite
 
 - **Source**: winget
@@ -87861,7 +87951,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `todayai-today.yml`
-- **URL**: https://releases.today.ai/apps/today/desktop/windows/release/x64/versions/1.29.0/2001360/Today-1.29.0-windows-x64.exe
+- **URL**: https://releases.today.ai/apps/today/desktop/windows/release/x64/versions/1.29.1/2001367/Today-1.29.1-windows-x64.exe
 
 #### todesktop-todesktop
 
@@ -87987,7 +88077,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `tomcoolpxl-cash.yml`
-- **URL**: https://github.com/tomcoolpxl/cash/releases/download/v2.5.4/cash-v2.5.4-setup.exe
+- **URL**: https://github.com/tomcoolpxl/cash/releases/download/v2.5.5/cash-v2.5.5-setup.exe
 
 #### tomcoolpxl-coolwsl
 
@@ -88059,7 +88149,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `tomotsugu-dev-hindsight.yml`
-- **URL**: https://github.com/Tomotsugu-dev/Hindsight/releases/download/v0.13.2/hindsight_0.13.2_x64-setup.exe
+- **URL**: https://github.com/Tomotsugu-dev/Backglance/releases/download/v0.13.3/Backglance_0.13.3_x64-setup.exe
 
 #### tomoyukioya-filehistoryclone
 
@@ -88770,7 +88860,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `trinavo-allinonemessengerhub.yml`
-- **URL**: https://github.com/doonfrs/all-in-one-messenger-hub-releases/releases/download/v1.1.67/AllInOneMessengerHub-Setup-1.1.67.exe
+- **URL**: https://github.com/doonfrs/all-in-one-messenger-hub-releases/releases/download/v1.1.70/AllInOneMessengerHub-Setup-1.1.70.exe
 
 #### trinsic-okapi
 
@@ -89508,7 +89598,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `ugurlabs-tenuvault.yml`
-- **URL**: https://github.com/ugurkocde/TenuVault/releases/download/v0.6.2/TenuVault-0.6.2-win-x64.exe
+- **URL**: https://github.com/ugurkocde/TenuVault/releases/download/v0.6.3/TenuVault-0.6.3-win-x64.exe
 
 #### ujjwaldadhich-darshan
 
@@ -90318,7 +90408,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `valtrainer-valtrainer.yml`
-- **URL**: https://github.com/idoraz1/ValTrainer/releases/download/v1.25.2/ValTrainer-1.25.2-Setup.exe
+- **URL**: https://github.com/idoraz1/ValTrainer/releases/download/v1.27.0/ValTrainer-1.27.0-Setup.exe
 
 #### valyreon-subloader
 
@@ -90705,7 +90795,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `vibe42-vibe42.yml`
-- **URL**: https://get-x.glhf.do/client-releases/windows_stable/native_app/windows/x86_64/0.18.8/2026120200/07d12afa0fc86d43/Vibe42-0.18.8-x86_64-pc-windows-msvc.exe
+- **URL**: https://get-x.glhf.do/client-releases/windows_stable/native_app/windows/x86_64/0.18.9/2026120300/3ad0398cbd4e092b/Vibe42-0.18.9-x86_64-pc-windows-msvc.exe
 
 #### vibebrains-vibeide
 
@@ -90750,7 +90840,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `vicoa-vicoa.yml`
-- **URL**: https://github.com/vicoa-ai/vicoa/releases/download/v0.2.5/Vicoa-Setup-0.2.5.exe
+- **URL**: https://github.com/vicoa-ai/vicoa/releases/download/v0.2.6/Vicoa-Setup-0.2.6.exe
 
 #### vicon-viflow-8
 
@@ -91920,7 +92010,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `vrchat-creatorcompanion.yml`
-- **URL**: https://vrcpm.vrchat.cloud/vcc/Builds/2.3.2/VRChat_CreatorCompanion_Setup_2.3.2.exe
+- **URL**: https://vrcpm.vrchat.cloud/vcc/Builds/2.4.5/VRChat_CreatorCompanion_Setup_2.4.5.exe
 
 #### vrcx-vrcx
 
@@ -92415,7 +92505,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `watarilabs-momentbackup.yml`
-- **URL**: https://releases.momentbackup.com/v1.0.23/MomentBackup_1.0.23_x64-setup.exe
+- **URL**: https://releases.momentbackup.com/v2.0.1/MomentBackup_2.0.1_x64-setup.exe
 
 #### watchguard-mobilevpnwithsslclient
 
@@ -92901,7 +92991,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `wgtunnel-wgtunnel.yml`
-- **URL**: https://github.com/wgtunnel/desktop/releases/download/v2.6.0/wgtunnel-2.6.0-win-x64-nsis.exe
+- **URL**: https://github.com/wgtunnel/desktop/releases/download/v2.7.0/wgtunnel-2.7.0-win-x64-nsis.exe
 
 #### wharflab-tally
 
@@ -92938,6 +93028,15 @@ Total entries processed: 10817
 - **Version**: 
 - **File**: `wherewhere-wsatools.yml`
 - **URL**: https://github.com/Paving-Base/WSA-Tools/releases/download/v0.0.1/WSATools.Installer_0.0.1.0_x64.msi
+
+#### whiparc-cli
+
+- **Source**: winget
+- **Name**: whiparc-cli
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `whiparc-cli.yml`
+- **URL**: https://github.com/whiparc/whiparc/releases/download/cli-v0.1.12/whiparc-setup-windows-amd64.exe
 
 #### whirlwindfx-signalrgb
 
@@ -94917,7 +95016,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `xiaoyouchr-ghostdownloader.yml`
-- **URL**: https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.6.4/Ghost-Downloader-v4.6.4-Windows-x86_64-Setup.exe
+- **URL**: https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.6.5/Ghost-Downloader-v4.6.5-Windows-x86_64-Setup.exe
 
 #### xiaozhu188-electron-vue-cloud-music
 
@@ -95439,7 +95538,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `xurudragon-xuruvoipclient.yml`
-- **URL**: https://github.com/XuruDragon/XuruVOIP/releases/download/1.0.0-RC1/XuruVoipClient-win-x64.msi
+- **URL**: https://github.com/XuruDragon/XuruVOIP/releases/download/0.2.0/XuruVoipClient-win-x64.msi
 
 #### xushengfeng-esearch
 
@@ -95648,6 +95747,15 @@ Total entries processed: 10817
 - **File**: `yang991178-fluent-reader.yml`
 - **URL**: https://github.com/yang991178/fluent-reader/releases/download/v1.2.2/Fluent.Reader.Setup.1.2.2.x64.exe
 
+#### yanicshikokot-fieldinspectpro
+
+- **Source**: winget
+- **Name**: yanicshikokot-fieldinspectpro
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `yanicshikokot-fieldinspectpro.yml`
+- **URL**: https://github.com/yanic-shikokot/Instant-/releases/download/v1.8.8/FieldInspect-Pro-Setup-1.8.8-x64.exe
+
 #### yanlearn2-rustic-backup
 
 - **Source**: winget
@@ -95853,7 +95961,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `yetone-nextaitranslator.yml`
-- **URL**: https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.76/NextAI.Translator_0.6.76_x64-setup.exe
+- **URL**: https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.79/NextAI.Translator_0.6.79_x64-setup.exe
 
 #### yetone-openaitranslator
 
@@ -96033,7 +96141,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `yt-dlp-yt-dlp.yml`
-- **URL**: https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe
+- **URL**: https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe
 
 #### ytmdesktop-ytmdesktop
 
@@ -96753,7 +96861,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `zhaokeli-fastgestures.yml`
-- **URL**: https://github.com/zhaokeli/FastGestures/releases/download/2.2.78/FastGestures-Setup-v2.2.78_x64.exe
+- **URL**: https://github.com/zhaokeli/FastGestures/releases/download/2.2.79/FastGestures-Setup-v2.2.79_x64.exe
 
 #### zhaopengme-gitnote
 
@@ -96852,7 +96960,7 @@ Total entries processed: 10817
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `zhukunpenglinyutong-ccgui.yml`
-- **URL**: https://github.com/zhukunpenglinyutong/desktop-cc-gui/releases/download/v1.2.7/CC.GUI_1.2.7_x64-setup.exe
+- **URL**: https://github.com/zhukunpenglinyutong/desktop-cc-gui/releases/download/v1.2.8/CC.GUI_1.2.8_x64-setup.exe
 
 #### ziad-tcg
 
@@ -97258,6 +97366,15 @@ Total entries processed: 10817
 - **Version**: 
 - **File**: `zwsoft-zwcad-2025.yml`
 - **URL**: https://upgrade-online.zwsoft.cn/zwcad/cad/2025/Release2.1_NEW3/ZWCAD_2025_2.1_Chs_Win_64bit_20250911.exe
+
+#### zwsoft-zwcad-2026-fr
+
+- **Source**: winget
+- **Name**: zwsoft-zwcad-2026-fr
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `zwsoft-zwcad-2026-fr.yml`
+- **URL**: https://zwfrance.s3.gra.perf.cloud.ovh.net/ZWCAD2026/20260828/ZWCAD_2026_Fra_Win_64bit_20260828.exe
 
 #### zwsoft-zwcad-2026
 
