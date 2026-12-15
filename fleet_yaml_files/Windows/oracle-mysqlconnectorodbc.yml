@@ -1,0 +1,7 @@
+url: https://cdn.mysql.com/archives/mysql-connector-odbc-26.7/mysql-connector-odbc-26.7.1-winx64.msi
+automatic_install: false
+self_service: false
+categories: []
+
+# Categories are currently limited to Browsers, Communication, Developer tools, and Productivity.
+# This is a minimum version of this file. All configurable parameters can be seen at https://fleetdm.com/docs/rest-api/rest-api#parameters139

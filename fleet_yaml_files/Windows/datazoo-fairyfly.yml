@@ -1,0 +1,7 @@
+url: https://github.com/DataZooDE/fairyfly/releases/download/v2026.10.25.2/fairyfly.msi
+automatic_install: false
+self_service: false
+categories: []
+
+# Categories are currently limited to Browsers, Communication, Developer tools, and Productivity.
+# This is a minimum version of this file. All configurable parameters can be seen at https://fleetdm.com/docs/rest-api/rest-api#parameters139
