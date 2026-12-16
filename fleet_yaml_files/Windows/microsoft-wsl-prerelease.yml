@@ -1,4 +1,4 @@
-url: https://github.com/microsoft/WSL/releases/download/2.9.9/wsl.2.9.9.0.x64.msi
+url: https://github.com/microsoft/WSL/releases/download/3.1.0/wsl.3.1.0.0.x64.msi
 automatic_install: false
 self_service: false
 categories: []
