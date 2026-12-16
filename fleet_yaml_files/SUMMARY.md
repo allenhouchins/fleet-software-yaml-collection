@@ -1,12 +1,12 @@
 # Fleet YAML Files Generated from Homebrew Casks, Installomator, and WinGet
 
-Generated on: 2026-12-15 00:03:25 UTC
+Generated on: 2026-12-16 01:47:51 UTC
 
 ## Summary
 
-Total entries processed: 11276
-- macOS files: 466
-- Windows files: 10810
+Total entries processed: 11334
+- macOS files: 468
+- Windows files: 10866
 
 ## Generated Files
 
@@ -235,7 +235,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `audioroute.yml`
-- **URL**: https://pub-ee5d9eb8d65945d1ba1716bc9ca61b0e.r2.dev/AudioRoute-1.3.2-signed.pkg
+- **URL**: https://pub-ee5d9eb8d65945d1ba1716bc9ca61b0e.r2.dev/AudioRoute-1.3.3-signed.pkg
 
 #### auto-subs
 
@@ -379,7 +379,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `bitfocus-buttons.yml`
-- **URL**: https://cf-pub.bitfocus.io/buttons/buttons/bitfocus-buttons-mac-arm-1.8.14-7414-stable-76c562e6.pkg
+- **URL**: https://cf-pub.bitfocus.io/buttons/4fe6ceb7583045f9afb2e49c33fe1807e7072ce2e701bd23c2751db4191cfeb2/darwin-arm64/8443550813b1dd378989dce3b4ebc2da859e674dac6c560e344f9e0336194bc8/bitfocus-buttons-mac-arm-1.10.4-8418-stable-d48bb7bc.pkg
 
 #### blackhole-16ch
 
@@ -460,7 +460,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `box-drive.yml`
-- **URL**: https://e3.boxcdn.net/desktop/releases/mac/BoxDrive-2.56.271.pkg
+- **URL**: https://e3.boxcdn.net/desktop/releases/mac/BoxDrive-2.56.281.pkg
 
 #### boxtools
 
@@ -883,7 +883,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `clamxav.yml`
-- **URL**: https://cdn.clamxav.com/ClamXAVdownloads/ClamXAV_3.11.1_11930_Installer.pkg
+- **URL**: https://cdn.clamxav.com/ClamXAVdownloads/ClamXAV_3.12_11978_Installer.pkg
 
 #### clash-party
 
@@ -1018,7 +1018,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `daedalus-mainnet.yml`
-- **URL**: https://update-cardano-mainnet.iohk.io/daedalus-11.6.3-88729-mainnet-18e0288d9-aarch64-darwin.pkg
+- **URL**: https://update-cardano-mainnet.iohk.io/daedalus-11.6.4-89331-mainnet-38b31ecb8-aarch64-darwin.pkg
 
 #### deepstream
 
@@ -1046,6 +1046,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `desktoppr.yml`
 - **URL**: https://github.com/scriptingosx/desktoppr/releases/download/v0.5/desktoppr-0.5-218.pkg
+
+#### dfublasterpro
+
+- **Source**: homebrew/installomator
+- **Name**: dfublasterpro
+- **Description**: Generated from Homebrew cask or Installomator script
+- **Version**: 
+- **File**: `dfublasterpro.yml`
+- **URL**: https://twocanoes-software-updates.s3.amazonaws.com/DFU_Blaster_Pro.pkg
 
 #### dialpad
 
@@ -1317,6 +1326,15 @@ Total entries processed: 11276
 - **File**: `entry.yml`
 - **URL**: https://playentry.org/uploads/data/installers/Entry-2.1.37.pkg
 
+#### enttec-emu
+
+- **Source**: homebrew/installomator
+- **Name**: enttec-emu
+- **Description**: Generated from Homebrew cask or Installomator script
+- **Version**: 
+- **File**: `enttec-emu.yml`
+- **URL**: https://s3-us-west-2.amazonaws.com/enttec-software-builds/emu/EMU-26.04.17.5.pkg
+
 #### epoccam
 
 - **Source**: homebrew/installomator
@@ -1432,7 +1450,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `fme.yml`
-- **URL**: https://downloads.safe.com/fme/2026/macos-aarch64/fme-form-2026.3.2-b26682-macosx-aarch64.pkg
+- **URL**: https://downloads.safe.com/fme/2026/macos-aarch64/fme-form-2026.4-b26835-macosx-aarch64.pkg
 
 #### folding-at-home-beta
 
@@ -1477,7 +1495,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `fujifilm-tether-app.yml`
-- **URL**: https://dl.fujifilm-x.com/support/software/tether-app-mac1341-9dhb25wz/FUJIFILM_TetherApp_Mac1341.pkg
+- **URL**: https://dl.fujifilm-x.com/support/software/tether-app-mac1350-xx12xm15/FUJIFILM_TetherApp_Mac1350.pkg
 
 #### fuse-t
 
@@ -1522,7 +1540,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `gamemaker-beta.yml`
-- **URL**: https://gms.yoyogames.com/GameMaker-2026.200.0.1235.pkg
+- **URL**: https://gms.yoyogames.com/GameMaker-2026.200.0.1236.pkg
 
 #### gamemaker-lts
 
@@ -2116,7 +2134,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `malwarebytes.yml`
-- **URL**: https://data-cdn.mbamupdates.com/web/mb5_mac/Malwarebytes-Mac-5.31.0.4441.pkg
+- **URL**: https://data-cdn.mbamupdates.com/web/mb5_mac/Malwarebytes-Mac-5.31.1.4442.pkg
 
 #### mamp
 
@@ -2530,7 +2548,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `nextcloud.yml`
-- **URL**: https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5.pkg
+- **URL**: https://github.com/nextcloud-releases/desktop/releases/download/v35.0.6/Nextcloud-35.0.6.pkg
 
 #### ninja-download-manager-ndm
 
@@ -2594,15 +2612,6 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `nperf.yml`
 - **URL**: https://repo.nperf.com/macos/nperf/nPerf-arm64-2.15.11.pkg
-
-#### ntfstool
-
-- **Source**: homebrew/installomator
-- **Name**: ntfstool
-- **Description**: Generated from Homebrew cask or Installomator script
-- **Version**: 
-- **File**: `ntfstool.yml`
-- **URL**: https://github.com/ntfstool/ntfstool/releases/download/4.7.2.18/Ntfstool_4.7.2.18_release.pkg
 
 #### nudge
 
@@ -2944,7 +2953,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `pixel-shift-combiner.yml`
-- **URL**: https://dl.fujifilm-x.com/support/software/pixel-shift-combiner-mac1071-azni331w/FUJIFILM_PixelShiftCombiner1071.pkg
+- **URL**: https://dl.fujifilm-x.com/support/software/pixel-shift-combiner-mac1080-xx12xm15/FUJIFILM_PixelShiftCombiner1080.pkg
 
 #### plugdata-nightly
 
@@ -3423,6 +3432,15 @@ Total entries processed: 11276
 - **File**: `shutter-encoder.yml`
 - **URL**: https://www.shutterencoder.com/Shutter%20Encoder%2020.6%20Apple%20Silicon.pkg
 
+#### shutterencoder
+
+- **Source**: homebrew/installomator
+- **Name**: shutterencoder
+- **Description**: Generated from Homebrew cask or Installomator script
+- **Version**: 
+- **File**: `shutterencoder.yml`
+- **URL**: https://www.shutterencoder.com/old%20versions/Mac/Shutter%20Encoder%20${appNewVersion}%20Mac%2064bits.pkg
+
 #### sleep-aid
 
 - **Source**: homebrew/installomator
@@ -3637,7 +3655,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `tailscale-app.yml`
-- **URL**: https://pkgs.tailscale.com/stable/Tailscale-1.106.5-macos.pkg
+- **URL**: https://pkgs.tailscale.com/stable/Tailscale-1.106.6-macos.pkg
 
 #### teamviewer
 
@@ -3772,7 +3790,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `tone3000.yml`
-- **URL**: https://github.com/tone-3000/tone3000-plugin/releases/download/v0.0.12/TONE3000-v0.0.12-macos-universal.pkg
+- **URL**: https://github.com/tone-3000/tone3000-plugin/releases/download/v0.0.14/TONE3000-v0.0.14-macos-universal.pkg
 
 #### topaz-gigapixel
 
@@ -3853,7 +3871,7 @@ Total entries processed: 11276
 - **Description**: Generated from Homebrew cask or Installomator script
 - **Version**: 
 - **File**: `unifi-identity-endpoint.yml`
-- **URL**: https://fw-download.ubnt.com/data/uid-identity-standard-desktop-app/f850-macOS-4.4.0-04ef3838-1fad-5dde-80fc-be3c3cf5dc0e.pkg
+- **URL**: https://fw-download.ubnt.com/data/uid-identity-standard-desktop-app/ff7d-macOS-4.4.1-04407979-c91f-5102-a99d-5697af241213.pkg
 
 #### unifi-identity-enterprise
 
@@ -4512,7 +4530,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `37signals-basecamp.yml`
-- **URL**: https://basecamp.com/desktop/Basecamp-5.2.5-setup.exe
+- **URL**: https://basecamp.com/desktop/Basecamp-5.2.6-setup.exe
 
 #### 3cx-callflowdesigner
 
@@ -4845,7 +4863,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `aahepburn-ragassistantforzotero.yml`
-- **URL**: https://github.com/Quiet-Signals-Lab/RAG-Assistant-for-Zotero/releases/download/v0.7.4/RAG.Assistant-0.7.4-win-x64.exe
+- **URL**: https://github.com/Quiet-Signals-Lab/RAG-Assistant-for-Zotero/releases/download/v0.8.0/RAG.Assistant-0.8.0-win-x64.exe
 
 #### aainaworld-aainadesktop
 
@@ -5054,6 +5072,15 @@ Total entries processed: 11276
 - **File**: `abgox-inputtip.yml`
 - **URL**: https://github.com/abgox/InputTip/releases/download/v3.6.12/InputTip.exe
 
+#### abhishekchandra-blindspot
+
+- **Source**: winget
+- **Name**: abhishekchandra-blindspot
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `abhishekchandra-blindspot.yml`
+- **URL**: https://github.com/abhichandra21/Blindspot-Windows/releases/download/v0.1.1/Blindspot-win-x64.msi
+
 #### abiruzzamanmolla-dailyprayertimer
 
 - **Source**: winget
@@ -5098,6 +5125,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `abnerla-ai-paper.yml`
 - **URL**: https://github.com/Abnerla/AI_paper/releases/download/v1.5.3/AI_Paper-v1.5.3-windows-setup.exe
+
+#### aboldev-kumo
+
+- **Source**: winget
+- **Name**: aboldev-kumo
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `aboldev-kumo.yml`
+- **URL**: https://github.com/AbolDev/kumo-client/releases/download/v1.13.0/kumo-windows-x64-setup.exe
 
 #### abowlofeleven-hopscout
 
@@ -6222,7 +6258,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `aenvo-muselink.yml`
-- **URL**: https://github.com/Aenvo/MuseLink/releases/download/v0.6.5/MuseLink-0.6.5-windows-x64-setup.exe
+- **URL**: https://github.com/Aenvo/MuseLink/releases/download/v0.6.6/MuseLink-0.6.6-windows-x64-setup.exe
 
 #### aerosoft-one
 
@@ -6276,7 +6312,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `aetox-aetoxharness.yml`
-- **URL**: https://github.com/Mikedev115/Aetox-Harness/releases/download/v1.11.81/aetox-amd64-installer.exe
+- **URL**: https://github.com/Mikedev115/Aetox-Harness/releases/download/v1.11.84/aetox-amd64-installer.exe
 
 #### afas-profitcommunicationcenter-1
 
@@ -6582,7 +6618,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `ahmednefzaoui-misterdownloadmanager.yml`
-- **URL**: https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.5.2/MisterDownloadManager-0.5.2-setup.exe
+- **URL**: https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-setup.exe
 
 #### ahmedragab-freevideoeditor
 
@@ -6744,7 +6780,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `ai94iq-copyloft.yml`
-- **URL**: https://github.com/ai94iq/Copyloft/releases/download/v0.5.0/Copyloft-Setup-0.5.0.msi
+- **URL**: https://github.com/ai94iq/Copyloft/releases/download/v0.5.2/Copyloft-Setup-0.5.2.msi
 
 #### aidotnet-nextcowork
 
@@ -7401,7 +7437,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `alex313031-thorium.yml`
-- **URL**: https://github.com/gz83/thorium/releases/download/M156.0.8078.28/thorium_SSE3_mini_installer.exe
+- **URL**: https://github.com/gz83/thorium/releases/download/M158.0.8127.41/thorium_SSE3_mini_installer.exe
 
 #### alexanderbrandt-aiconsumptiontracker
 
@@ -7725,7 +7761,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `alibaba-qoderwake.yml`
-- **URL**: https://download.qoder.com/qoderwake/installers/1.3.3/qoderwake_1.3.3_windows_amd64_installer.exe
+- **URL**: https://download.qoder.com/qoderwake/installers/1.3.4/qoderwake_1.3.4_windows_amd64_installer.exe
 
 #### alibaba-qoderwork
 
@@ -8303,6 +8339,24 @@ Total entries processed: 11276
 - **File**: `altova-diffdog-2026-professional.yml`
 - **URL**: https://cdn.sw.altova.com/v2026r2/en/DiffDogProf2026rel2_x64.exe
 
+#### altova-diffdog-2027-enterprise
+
+- **Source**: winget
+- **Name**: altova-diffdog-2027-enterprise
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `altova-diffdog-2027-enterprise.yml`
+- **URL**: https://cdn.sw.altova.com/v2027/en/DiffDogEnt2027_x64.exe
+
+#### altova-diffdog-2027-professional
+
+- **Source**: winget
+- **Name**: altova-diffdog-2027-professional
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `altova-diffdog-2027-professional.yml`
+- **URL**: https://cdn.sw.altova.com/v2027/en/DiffDogProf2027_x64.exe
+
 #### altova-diffdogserver-2025
 
 - **Source**: winget
@@ -8465,6 +8519,24 @@ Total entries processed: 11276
 - **File**: `altova-mapforce-2026-professional.yml`
 - **URL**: https://cdn.sw.altova.com/v2026r2/en/MapForceProf2026rel2_x64.exe
 
+#### altova-mapforce-2027-enterprise
+
+- **Source**: winget
+- **Name**: altova-mapforce-2027-enterprise
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `altova-mapforce-2027-enterprise.yml`
+- **URL**: https://cdn.sw.altova.com/v2027/en/MapForceEnt2027_x64.exe
+
+#### altova-mapforce-2027-professional
+
+- **Source**: winget
+- **Name**: altova-mapforce-2027-professional
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `altova-mapforce-2027-professional.yml`
+- **URL**: https://cdn.sw.altova.com/v2027/en/MapForceProf2027_x64.exe
+
 #### altova-mapforceserver-2025-advanced
 
 - **Source**: winget
@@ -8582,6 +8654,15 @@ Total entries processed: 11276
 - **File**: `altova-missionkit-2026-professional.yml`
 - **URL**: https://cdn.sw.altova.com/v2026r2/en/MissionKitProf2026rel2_x64.exe
 
+#### altova-missionkit-2027-enterprise
+
+- **Source**: winget
+- **Name**: altova-missionkit-2027-enterprise
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `altova-missionkit-2027-enterprise.yml`
+- **URL**: https://cdn.sw.altova.com/v2027/en/MissionKitEnt2027_x64.exe
+
 #### altova-missionkit-2027-professional
 
 - **Source**: winget
@@ -8689,6 +8770,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `altova-schemaagent-2026.yml`
 - **URL**: https://cdn.sw.altova.com/v2026r2/en/SchemaAgent2026rel2_x64.exe
+
+#### altova-schemaagent-2027
+
+- **Source**: winget
+- **Name**: altova-schemaagent-2027
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `altova-schemaagent-2027.yml`
+- **URL**: https://cdn.sw.altova.com/v2027/en/SchemaAgent2027_x64.exe
 
 #### altova-schemaagentserver-2023
 
@@ -8807,6 +8897,15 @@ Total entries processed: 11276
 - **File**: `altova-stylevision-2027-enterprise.yml`
 - **URL**: https://cdn.sw.altova.com/v2027/en/StyleVisionEnt2027_x64.exe
 
+#### altova-stylevision-2027-professional
+
+- **Source**: winget
+- **Name**: altova-stylevision-2027-professional
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `altova-stylevision-2027-professional.yml`
+- **URL**: https://cdn.sw.altova.com/v2027/en/StyleVisionProf2027_x64.exe
+
 #### altova-stylevisionserver-2025
 
 - **Source**: winget
@@ -8906,6 +9005,15 @@ Total entries processed: 11276
 - **File**: `altova-umodel-2026-professional.yml`
 - **URL**: https://cdn.sw.altova.com/v2026r2/en/UModelProf2026rel2_x64.exe
 
+#### altova-umodel-2027-enterprise
+
+- **Source**: winget
+- **Name**: altova-umodel-2027-enterprise
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `altova-umodel-2027-enterprise.yml`
+- **URL**: https://cdn.sw.altova.com/v2027/en/UModelEnt2027_x64.exe
+
 #### altova-xmlspy-2023-enterprise
 
 - **Source**: winget
@@ -8977,6 +9085,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `altova-xmlspy-2026-professional.yml`
 - **URL**: https://cdn.sw.altova.com/v2026r2/en/XMLSpyProf2026rel2_x64.exe
+
+#### altova-xmlspy-2027-enterprise
+
+- **Source**: winget
+- **Name**: altova-xmlspy-2027-enterprise
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `altova-xmlspy-2027-enterprise.yml`
+- **URL**: https://cdn.sw.altova.com/v2027/en/XMLSpyEnt2027_x64.exe
 
 #### altsnap-altsnap
 
@@ -9084,7 +9201,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `amazon-athenaodbcdriver-2.yml`
-- **URL**: https://aws-analytics-downloads-us-east-1.s3.us-east-1.amazonaws.com/athena/ODBC/v2.6.0.0/Windows/AmazonAthenaODBC-2.6.0.0-windows-amd64.msi
+- **URL**: https://aws-analytics-downloads-us-east-1.s3.us-east-1.amazonaws.com/athena/ODBC/v2.7.0.0/Windows/AmazonAthenaODBC-2.7.0.0-windows-amd64.msi
 
 #### amazon-awscli
 
@@ -9723,7 +9840,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `analysedecircuit-oxideterm.yml`
-- **URL**: https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.1/OxideTerm_2.5.1_windows_x64-setup.exe
+- **URL**: https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.2/OxideTerm_2.5.2_windows_x64-setup.exe
 
 #### anandprtp-antra
 
@@ -9877,6 +9994,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `andrewbrey-flot.yml`
 - **URL**: https://github.com/andrewbrey/flot/releases/download/v3.0.0/Flot.setup.3.0.0.exe
+
+#### andrewmarkin-shprot
+
+- **Source**: winget
+- **Name**: andrewmarkin-shprot
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `andrewmarkin-shprot.yml`
+- **URL**: https://github.com/andrew-markin/shprot/releases/download/v1.8/Shprot-1.8.exe
 
 #### andrewng-openworker
 
@@ -11091,7 +11217,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `argoproj-argocd.yml`
-- **URL**: https://github.com/argoproj/argo-cd/releases/download/v3.6.4/argocd-windows-amd64.exe
+- **URL**: https://github.com/argoproj/argo-cd/releases/download/v3.6.7/argocd-windows-amd64.exe
 
 #### argotronic-argusmonitor
 
@@ -11101,6 +11227,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `argotronic-argusmonitor.yml`
 - **URL**: https://www.argusmonitor.com/downloads/ArgusMonitor_Setup.exe
+
+#### arhasindia-brutaloptimizer
+
+- **Source**: winget
+- **Name**: arhasindia-brutaloptimizer
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `arhasindia-brutaloptimizer.yml`
+- **URL**: https://brutaloptimizer.com/downloads/BRUTALOptimizer-8.4.0.exe
 
 #### arianesline-ariane
 
@@ -11325,7 +11460,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `artcraft-craftlauncher.yml`
-- **URL**: https://github.com/storytold/craft-launcher/releases/download/v0.20.9/artcraft-launcher-0.20.9-windows-x64.msi
+- **URL**: https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-windows-x64.msi
 
 #### artcraft-deckcraft
 
@@ -11361,7 +11496,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `artcraft-figcraft.yml`
-- **URL**: https://github.com/storytold/figcraft/releases/download/v0.10.0/figcraft-0.10.0-windows-x64.msi
+- **URL**: https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-windows-x64.msi
 
 #### artcraft-filmcraft
 
@@ -11550,7 +11685,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `arvindell-sessiongraph.yml`
-- **URL**: https://github.com/arvindell/sessiongraph/releases/download/v1.0.41/sessiongraph-win32-x64.msi
+- **URL**: https://github.com/arvindell/sessiongraph/releases/download/v1.0.43/sessiongraph-win32-x64.msi
 
 #### aryanzahir-csvpeek
 
@@ -11820,7 +11955,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `asterprivacy-astermail.yml`
-- **URL**: https://github.com/Aster-Privacy/Aster-Mail/releases/download/v1.5.0/Aster-Mail-x64-setup.exe
+- **URL**: https://github.com/Aster-Privacy/Aster-Mail/releases/download/v1.5.1/Aster-Mail-x64-setup.exe
 
 #### astrafoundry-arion
 
@@ -11829,7 +11964,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `astrafoundry-arion.yml`
-- **URL**: https://github.com/AstraFoundry/Arion/releases/download/v0.1.7/arion-setup-0.1.7-amd64.exe
+- **URL**: https://github.com/AstraFoundry/Arion/releases/download/v0.1.8/arion-setup-0.1.8-amd64.exe
 
 #### astrbot-astrbotlauncher
 
@@ -12685,6 +12820,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `avestura-jtray.yml`
 - **URL**: https://github.com/avestura/JalaliTray/releases/download/v0.0.4/JalaliTray-win-x64-self-contained.exe
+
+#### avi12-pade
+
+- **Source**: winget
+- **Name**: avi12-pade
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `avi12-pade.yml`
+- **URL**: https://github.com/avi12/pade/releases/download/v0.8.0/PADE-0.8.0.exe
 
 #### avidemux-avidemux
 
@@ -13791,7 +13935,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `balena-balenacli.yml`
-- **URL**: https://github.com/balena-io/balena-cli/releases/download/v26.3.1/balena-cli-v26.3.1-windows-x64-installer.exe
+- **URL**: https://github.com/balena-io/balena-cli/releases/download/v26.3.3/balena-cli-v26.3.3-windows-x64-installer.exe
 
 #### balena-etcher
 
@@ -13863,7 +14007,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `bandbinder-bandbinder.yml`
-- **URL**: https://download.bandbinder.app/releases/1.8.1/BandBinder-windows-x64-setup.exe
+- **URL**: https://download.bandbinder.app/releases/1.8.2/BandBinder-windows-x64-setup.exe
 
 #### bandicamcompany-bandicam
 
@@ -15591,7 +15735,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `bherbruck-solidcraft.yml`
-- **URL**: https://github.com/tangency-labs/solidcraft/releases/download/v0.59.0/solidcraft-0.59.0-windows-x64.msi
+- **URL**: https://github.com/tangency-labs/solidcraft/releases/download/v0.65.0/solidcraft-0.65.0-windows-x64.msi
 
 #### bibapcs-bibayanji
 
@@ -15843,7 +15987,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `binaryfortress-cloudshow.yml`
-- **URL**: https://binaryfortressdownloads.com/Download/BFSFiles/128/CloudShowLauncherSetup-6.9.0.exe
+- **URL**: https://binaryfortressdownloads.com/Download/BFSFiles/128/CloudShowLauncherSetup-6.9.1.exe
 
 #### binaryfortress-displayfusion
 
@@ -15897,7 +16041,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `binaryfortress-voicebot.yml`
-- **URL**: https://binaryfortressdownloads.com/Download/BFSFiles/123/VoiceBotSetup-4.1.exe
+- **URL**: https://binaryfortressdownloads.com/Download/BFSFiles/123/VoiceBotSetup-4.1.1.exe
 
 #### binaryfortress-windowinspector
 
@@ -16168,6 +16312,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `binjr-core-x64.yml`
 - **URL**: https://github.com/binjr/binjr/releases/download/v3.32.0/binjr-3.32.0_windows-x86_64.msi
+
+#### biokalandra-oreja
+
+- **Source**: winget
+- **Name**: biokalandra-oreja
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `biokalandra-oreja.yml`
+- **URL**: https://github.com/BioKalandra/oreja/releases/download/v0.1.0/Oreja.exe
 
 #### biomejs-biome
 
@@ -17202,7 +17355,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `bostrot-wslmanager.yml`
-- **URL**: https://github.com/bostrot/wslmanager/releases/download/v2.8.1/wsl2-distro-manager-v2.8.1-setup.exe
+- **URL**: https://github.com/bostrot/wslmanager/releases/download/v2.8.2/wsl2-distro-manager-v2.8.2-setup.exe
 
 #### bosyun-boardmix-cn
 
@@ -18300,7 +18453,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `bytedance-doudian.yml`
-- **URL**: https://lf3-cdn-tos.bytescm.com/obj/ecom-dianshang-im/pigeon-client/win-x64/1.3.8/1.3.88_601678037/doudian_v1.3.8_x64.exe
+- **URL**: https://lf3-cdn-tos.bytescm.com/obj/ecom-dianshang-im/pigeon-client/win-x64/1.3.9/1.3.90_616764749/doudian_v1.3.9_x64.exe
 
 #### bytedance-douyin
 
@@ -18480,7 +18633,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `bytepioneer-ai-codexhost.yml`
-- **URL**: https://github.com/BytePioneer-AI/codex-host/releases/download/v0.46.0/codexhost-0.46.0-windows-x64.exe
+- **URL**: https://github.com/BytePioneer-AI/codex-host/releases/download/v0.48.0/codexhost-0.48.0-windows-x64.exe
 
 #### bytical-nerva
 
@@ -18732,7 +18885,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `can1357-oh-my-pi.yml`
-- **URL**: https://github.com/can1357/oh-my-pi/releases/download/v19.6.0/omp-windows-x64.exe
+- **URL**: https://github.com/can1357/oh-my-pi/releases/download/v19.7.0/omp-windows-x64.exe
 
 #### candycreamalgorithm-kanatomell
 
@@ -18822,7 +18975,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `canva-canva-cn.yml`
-- **URL**: https://desktop-release.canva.cn/Canva可画%20Setup%201.129.0-cn.exe
+- **URL**: https://desktop-release.canva.cn/Canva可画%20Setup%201.130.0-cn.exe
 
 #### canva-canva
 
@@ -18831,7 +18984,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `canva-canva.yml`
-- **URL**: https://desktop-release.canva.com/Canva%20Setup%201.129.0.exe
+- **URL**: https://desktop-release.canva.com/Canva%20Setup%201.130.0.exe
 
 #### canva-cavalry
 
@@ -19200,7 +19353,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `cccadet-omni-sql.yml`
-- **URL**: https://github.com/cccadet/omni-sql/releases/download/v0.27.0/omni-sql_0.27.0_x64-setup.exe
+- **URL**: https://github.com/cccadet/omni-sql/releases/download/v0.28.0/omni-sql_0.28.0_x64-setup.exe
 
 #### ccch1mneyyy-dsh-tui
 
@@ -19508,6 +19661,15 @@ Total entries processed: 11276
 - **File**: `cfx-re-redm.yml`
 - **URL**: https://content.cfx.re/mirrors/client_download/RedM.exe
 
+#### cgaeking-rootmind
+
+- **Source**: winget
+- **Name**: cgaeking-rootmind
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `cgaeking-rootmind.yml`
+- **URL**: https://github.com/cgaeking/rootmind/releases/download/v2.10.2/RootMind-Setup-x64.exe
+
 #### ch41ned-portkill
 
 - **Source**: winget
@@ -19587,7 +19749,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `changyo-dela.yml`
-- **URL**: https://github.com/Chang-Yo/Dela/releases/download/v3.4.4/Dela-3.4.4-win-x64.exe
+- **URL**: https://github.com/Chang-Yo/Dela/releases/download/v3.4.7/Dela-3.4.7-win-x64.exe
 
 #### chanplecai-smarttaskbar
 
@@ -19803,7 +19965,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `chen08209-flclash.yml`
-- **URL**: https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-setup.exe
+- **URL**: https://github.com/chen08209/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-setup.exe
 
 #### chengsoon-belfry
 
@@ -20757,7 +20919,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `clashvergerev-clashvergerev.yml`
-- **URL**: https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.9/Clash.Verge_2.5.9_x64-setup.exe
+- **URL**: https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64-setup.exe
 
 #### classicdiy-modbustool
 
@@ -20776,6 +20938,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `classicoldsong-apollo.yml`
 - **URL**: https://github.com/ClassicOldSong/Apollo/releases/download/v0.2.9-alpha.8/Apollo.exe
+
+#### clavisencryption-clavisencrypt
+
+- **Source**: winget
+- **Name**: clavisencryption-clavisencrypt
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `clavisencryption-clavisencrypt.yml`
+- **URL**: https://github.com/clavisenc/FileEncryptionApp-updates/releases/download/v3.18.3/Clavis-Setup.exe
 
 #### clawsharp-clawsharp
 
@@ -21702,7 +21873,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `codexu-notegen.yml`
-- **URL**: https://github.com/codexu/note-gen/releases/download/note-gen-v0.40.1/NoteGen_0.40.1_x64-setup.exe
+- **URL**: https://github.com/codexu/note-gen/releases/download/note-gen-v0.41.0/NoteGen_0.41.0_x64-setup.exe
 
 #### codezeno-claudecodeusagemonitor
 
@@ -22026,7 +22197,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `comfy-comfyui-desktop.yml`
-- **URL**: https://download.todesktop.com/241130tqe9q3y/Comfy%20Desktop%20Setup%201.2.5%20-%20Build%202612089j3jd34zh-x64.exe
+- **URL**: https://download.todesktop.com/241130tqe9q3y/Comfy%20Desktop%20Setup%201.3.0%20-%20Build%20261215j6adxhuvh-x64.exe
 
 #### comiccatcher-comiccatcher
 
@@ -22044,7 +22215,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `commandcode-commandcodedesktop.yml`
-- **URL**: https://github.com/CommandCodeAI/desktop/releases/download/v0.2.5/CommandCode-Setup.exe
+- **URL**: https://github.com/CommandCodeAI/desktop/releases/download/v0.2.6/CommandCode-Setup.exe
 
 #### commandline-wave
 
@@ -22422,7 +22593,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `cookieboty-nomi.yml`
-- **URL**: https://github.com/Cookieboty/nomi/releases/download/v2.6.2/Nomi-Setup-2.6.2.exe
+- **URL**: https://github.com/Cookieboty/nomi/releases/download/v2.6.3/Nomi-Setup-2.6.3.exe
 
 #### coolcoala-koalaclash
 
@@ -22557,7 +22728,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `core-ai-phoenixcode.yml`
-- **URL**: https://github.com/phcode-dev/phoenix-desktop/releases/download/prod-app-v5.5.11/Phoenix.Code_5.5.11_x64-setup.exe
+- **URL**: https://github.com/phcode-dev/phoenix-desktop/releases/download/prod-app-v5.5.13/Phoenix.Code_5.5.13_x64-setup.exe
 
 #### coreftp-coreftp
 
@@ -23043,7 +23214,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `craftimonstudio-craftimonstudio.yml`
-- **URL**: https://github.com/Tunainvader/craftimon-studio-downloads/releases/download/v0.1.29/craftimon-studio-0.1.29-setup-x64.exe
+- **URL**: https://github.com/Tunainvader/craftimon-studio-downloads/releases/download/v0.1.34/craftimon-studio-0.1.34-setup-x64.exe
 
 #### crashplan-crashplan
 
@@ -23088,7 +23259,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `crazyfigure-noteboard.yml`
-- **URL**: https://github.com/CrazyFigure/NoteBoard/releases/download/v0.9.8/NoteBoard_0.9.8_windows_x64-setup.exe
+- **URL**: https://github.com/CrazyFigure/NoteBoard/releases/download/v0.9.9/NoteBoard_0.9.9_windows_x64-setup.exe
 
 #### crazyfigure-quickcli
 
@@ -23196,7 +23367,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `creativeforce-triad.yml`
-- **URL**: https://download.creativeforce.io/released-files.042024/prod/triad/win/Triad-4.6.0-win-x64.exe
+- **URL**: https://download.creativeforce.io/released-files.042024/prod/triad/win/Triad-4.8.0-win-x64.exe
 
 #### creativetechnology-creativenexus
 
@@ -23818,6 +23989,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `cybelsoft-driverscloud.yml`
 - **URL**: https://dcdrivers.driverscloud.com/applis/DriversCloudx64_12_0_30.exe
+
+#### cyberbara01-aitudesk
+
+- **Source**: winget
+- **Name**: cyberbara01-aitudesk
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `cyberbara01-aitudesk.yml`
+- **URL**: https://github.com/cyberbara01/aitudesk/releases/download/v1.0.0/AITU-Desk_1.0.0_x64-setup.exe
 
 #### cyberbotics-webots
 
@@ -24744,7 +24924,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `datatools-catcli.yml`
-- **URL**: https://docs.justcat.it/releases/cat-cli-3.3.1-setup.exe
+- **URL**: https://docs.justcat.it/releases/cat-cli-3.3.2-setup.exe
 
 #### datazoo-fairyfly
 
@@ -24924,7 +25104,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `davidondrej-cloudroom.yml`
-- **URL**: https://github.com/davidondrej/cloudroom/releases/download/gui-v202/Cloudroom-v202-x64.exe
+- **URL**: https://github.com/davidondrej/cloudroom/releases/download/gui-v205/Cloudroom-v205-x64.exe
 
 #### davidrector-linkage
 
@@ -24969,7 +25149,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `davidvkimball-zeku.yml`
-- **URL**: https://releases.zeku.dev/download/Zeku_0.1.37_x64-setup.exe
+- **URL**: https://releases.zeku.dev/download/Zeku_0.1.38_x64-setup.exe
 
 #### davidwheatley-fs2020-livery-manager
 
@@ -25158,7 +25338,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `dcouple-grain.yml`
-- **URL**: https://updates.rungrain.com/grain/win32/x64/Grain-0.4.1-win-x64-setup.exe
+- **URL**: https://updates.rungrain.com/grain/win32/x64/Grain-0.4.2-win-x64-setup.exe
 
 #### dcouple-pane
 
@@ -25167,7 +25347,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `dcouple-pane.yml`
-- **URL**: https://github.com/greenfield-inc/Pane/releases/download/v2.4.282/Pane-2.4.282-Windows-x64.exe
+- **URL**: https://github.com/greenfield-inc/Pane/releases/download/v2.4.284/Pane-2.4.284-Windows-x64.exe
 
 #### dcss-dungeoncrawlstonesoup
 
@@ -25394,6 +25574,15 @@ Total entries processed: 11276
 - **File**: `deepseek-deepseekharnessdesktop.yml`
 - **URL**: https://download.deepseek.com/dsh-desk/bin/win-x64/stable/deepseek-harness-0.3.0-rc.2-win-x64.exe
 
+#### deepvibe-eu-deepvibe
+
+- **Source**: winget
+- **Name**: deepvibe-eu-deepvibe
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `deepvibe-eu-deepvibe.yml`
+- **URL**: https://github.com/deepvibe-eu/DeepVibe/releases/download/v1.0.9/DeepVibe-1.0.9-win-x64.exe
+
 #### defguard-defguard
 
 - **Source**: winget
@@ -25491,7 +25680,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `delinea-thycoticlocalsecurityagent.yml`
-- **URL**: https://tmsnuget.thycotic.com/software/Agents/Delinea_LocalSecurityAgent_x64_13_0_1058.msi
+- **URL**: https://tmsnuget.thycotic.com/software/Agents/Delinea_LocalSecurityAgent_x64_13_0_2064.msi
 
 #### deliro-mt
 
@@ -25689,7 +25878,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `der-floh-cursorinstallercreator.yml`
-- **URL**: https://github.com/Der-Floh/Cursor-Installer-Creator/releases/download/v4.0.0/CursorInstallerCreator-win-x64-Setup.exe
+- **URL**: https://github.com/Der-Floh/Cursor-Installer-Creator/releases/download/v4.1.0/CursorInstallerCreator-win-x64-Setup.exe
 
 #### der-floh-vectortocursor
 
@@ -26058,7 +26247,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `devolutions-powershelluniversal.yml`
-- **URL**: https://cdn.devolutions.net/download/Devolutions.PowerShellUniversal.2027.1.1.0.msi
+- **URL**: https://cdn.devolutions.net/download/Devolutions.PowerShellUniversal.2027.1.2.0.msi
 
 #### devolutions-remotedesktopmanager
 
@@ -26085,7 +26274,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `devolutions-serverconsole.yml`
-- **URL**: https://cdn.devolutions.net/download/Setup.Devolutions.Console.2027.1.4.0.exe
+- **URL**: https://cdn.devolutions.net/download/Setup.Devolutions.Console.2027.1.6.0.exe
 
 #### devolutions-unigetui
 
@@ -26193,7 +26382,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `dfnetresearch-dfdiscover.yml`
-- **URL**: https://www.dfnetresearch.com/wp-content/uploads/dfdiscover/5.11.2apps/DFexplore_5_11_2.msi
+- **URL**: https://www.dfnetresearch.com/wp-content/uploads/dfdiscover/5.12.0apps/DFdiscover_5_12_0.msi
 
 #### dfnetresearch-dfexplore
 
@@ -26463,7 +26652,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `digitalgraffitillc-gameshim.yml`
-- **URL**: https://github.com/shoemael/gameshim/releases/download/v0.5.1/GameShim-Setup-0.5.1-x64.exe
+- **URL**: https://github.com/shoemael/gameshim/releases/download/v0.6.0/GameShim-Setup-0.6.0-x64.exe
 
 #### digitalscholar-tropy
 
@@ -26787,7 +26976,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `discord-discord.yml`
-- **URL**: https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9273/DiscordSetup.exe
+- **URL**: https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/DiscordSetup.exe
 
 #### discoverworthy-roost
 
@@ -27021,7 +27210,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `diygod-pinky.yml`
-- **URL**: https://github.com/DIYgod/pinky/releases/download/v2026.1214.5/pinky-setup-2026.1214.5-amd64.exe
+- **URL**: https://github.com/DIYgod/pinky/releases/download/v2026.1216.1/pinky-setup-2026.1216.1-amd64.exe
 
 #### dj7nt-waveloggate
 
@@ -27156,7 +27345,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `dlslabs-daylo.yml`
-- **URL**: https://github.com/henfrydls/daylo/releases/download/v1.5.0/Daylo-windows-x64-setup.exe
+- **URL**: https://github.com/henfrydls/daylo/releases/download/v1.6.3/Daylo-windows-x64-setup.exe
 
 #### dmezhnov-knitcalc
 
@@ -28066,6 +28255,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `dsheiko-puppetry.yml`
 - **URL**: https://github.com/dsheiko/puppetry/releases/download/v3.2.6/puppetry-win-v3.2.6-x64.msi
+
+#### dspv-caprockdesktop
+
+- **Source**: winget
+- **Name**: dspv-caprockdesktop
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `dspv-caprockdesktop.yml`
+- **URL**: https://github.com/dspv/caprock/releases/download/v0.233.0/Caprock_0.233.0_x64-setup.exe
 
 #### dswiss-securesafe
 
@@ -29523,7 +29721,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `eibol-ffmpegbatchavconverter.yml`
-- **URL**: https://github.com/eibols/ffmpeg_batch/releases/download/3.2.9/FFBatch_AV_Converter_3.2.9_64bit.exe
+- **URL**: https://github.com/eibols/ffmpeg_batch/releases/download/3.4.0/FFBatch_AV_Converter_3.4.0_64bit.exe
 
 #### eiffelsoftware-eiffelstudio-stable
 
@@ -30083,6 +30281,15 @@ Total entries processed: 11276
 - **File**: `ellosoft-awscredentialsmanager.yml`
 - **URL**: https://github.com/ellosoft/aws-cred-mgr/releases/download/1.3.0/aws-cred-mgr-win-x64.exe
 
+#### elospeed-stemmaker
+
+- **Source**: winget
+- **Name**: elospeed-stemmaker
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `elospeed-stemmaker.yml`
+- **URL**: https://github.com/Elospeed/StemMaker/releases/download/v2.6/StemMaker-2.6-Setup.exe
+
 #### eloston-ungoogled-chromium
 
 - **Source**: winget
@@ -30378,7 +30585,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `enercon-scadaremote.yml`
-- **URL**: https://ecprdscadaremotegwcst.blob.core.windows.net/scadaremote/enercon-scada-remote-3-18-4-setup.msi
+- **URL**: https://ecprdscadaremotegwcst.blob.core.windows.net/scadaremote/enercon-scada-remote-3-19-1-setup.msi
 
 #### eniac-tech-flexdesigner
 
@@ -30695,6 +30902,15 @@ Total entries processed: 11276
 - **File**: `equicord-equilotl.yml`
 - **URL**: https://github.com/Equicord/Equilotl/releases/download/v2.4.3/EquilotlCli-x64.exe
 
+#### erdemsoftware-portly
+
+- **Source**: winget
+- **Name**: erdemsoftware-portly
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `erdemsoftware-portly.yml`
+- **URL**: https://github.com/erdemsoftware/portly/releases/download/v2.0.2/Portly-2.0.2-win10-11-setup.exe
+
 #### erez-c137-netspeedtray
 
 - **Source**: winget
@@ -30748,6 +30964,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `erkanozguryilmaz-displaycal.yml`
 - **URL**: https://github.com/eoyilmaz/displaycal-py3/releases/download/3.9.19/DisplayCAL-3.9.19-Windows-x64.exe
+
+#### erkemoz-channelanalytics
+
+- **Source**: winget
+- **Name**: erkemoz-channelanalytics
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `erkemoz-channelanalytics.yml`
+- **URL**: https://github.com/erkemoz-wq/erkemoz-channel-analytics/releases/download/v2.0.0/ErkemozChannelAnalytics_Kurulum_2.0.0.exe
 
 #### erkinbek-bigtext
 
@@ -31206,7 +31431,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `evercraftlabs-maestri.yml`
-- **URL**: https://cdn.maestri.dev/win/x64/Maestri-Setup-0.33.1-x64.exe
+- **URL**: https://cdn.maestri.dev/win/x64/Maestri-Setup-0.34.1-x64.exe
 
 #### everedit-everedit
 
@@ -31388,6 +31613,15 @@ Total entries processed: 11276
 - **File**: `exitstatus-diskspacemonitor.yml`
 - **URL**: https://github.com/ExitStatus/DiskSpaceMonitor/releases/download/v1.1.0/DiskSpaceMonitor-1.1.0-win-x64-selfcontained.exe
 
+#### exo-dread-tack
+
+- **Source**: winget
+- **Name**: exo-dread-tack
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `exo-dread-tack.yml`
+- **URL**: https://github.com/Exo-dread/tack/releases/download/v1.9.0/Tack-1.9.0-setup.exe
+
 #### explodingcb-indicative
 
 - **Source**: winget
@@ -31548,7 +31782,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `fabio286-antares.yml`
-- **URL**: https://github.com/antares-sql/antares/releases/download/v0.7.9/Antares-0.7.9-win.exe
+- **URL**: https://github.com/antares-sql/antares/releases/download/v1.0.0/Antares-1.0.0-win_x64.exe
 
 #### fabiocolor-advanceddirtremoval
 
@@ -31638,7 +31872,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `factset-factsetworkstation.yml`
-- **URL**: https://download.factset.com/software/workstation/FactSet_Workstation_2016_75B_x64.msi
+- **URL**: https://download.factset.com/software/workstation/FactSet_Workstation_2016_75C_x64.msi
 
 #### fafarunner-fafarunner
 
@@ -31827,7 +32061,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `fangyuan025-chaty.yml`
-- **URL**: https://github.com/Fangyuan025/Chaty/releases/download/v2.4.6/Chaty_2.4.6_x64-setup.exe
+- **URL**: https://github.com/Fangyuan025/Chaty/releases/download/v2.4.7/Chaty_2.4.7_x64-setup.exe
 
 #### fanis-claudecodeswitcher
 
@@ -32286,7 +32520,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `fernandomaclen-hollama.yml`
-- **URL**: https://github.com/fmaclen/hollama/releases/download/0.35.1/Hollama_0.35.1-win-x64.exe
+- **URL**: https://github.com/fmaclen/hollama/releases/download/0.39.0/Hollama_0.39.0-win-x64.exe
 
 #### fernlooptechnologies-whatsappaipro
 
@@ -32547,7 +32781,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `finesssee-win-codexbar.yml`
-- **URL**: https://github.com/nesszer/Win-CodexBar/releases/download/v0.85.0/CodexBar-0.85.0-Setup.exe
+- **URL**: https://github.com/nesszer/Win-CodexBar/releases/download/v0.87.0/CodexBar-0.87.0-Setup.exe
 
 #### fing-fing
 
@@ -32808,7 +33042,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `flamingoai-openframeconsole.yml`
-- **URL**: https://github.com/flamingo-stack/openframe-oss-frontend/releases/download/1.0.196/OpenFrame-Console_1.0.196_x64-setup.exe
+- **URL**: https://github.com/flamingo-stack/openframe-oss-frontend/releases/download/1.0.376/OpenFrame-Console_1.0.376_x64-setup.exe
 
 #### flashpeak-slimjet
 
@@ -33305,6 +33539,15 @@ Total entries processed: 11276
 - **File**: `floating-frame.yml`
 - **URL**: https://github.com/floating/frame/releases/download/v0.6.9/Frame-Setup-0.6.9.exe
 
+#### flockbay-flockbay
+
+- **Source**: winget
+- **Name**: flockbay-flockbay
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `flockbay-flockbay.yml`
+- **URL**: https://api.flockbay.com/bootstrap/plan672/windows/stable-x86_64-v1/3.7.17/i-067ec444a9b8cd5ee16660702166688d69b368fe286119ad6bd4d1b4d97a52d3/Flockbay_3.7.17_x64-setup.exe
+
 #### florianfechner-cells
 
 - **Source**: winget
@@ -33789,7 +34032,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `foundry376-mailspring.yml`
-- **URL**: https://github.com/Foundry376/Mailspring/releases/download/1.9.2/MailspringSetup.exe
+- **URL**: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/MailspringSetup.exe
 
 #### foundrylabs-devbook
 
@@ -33906,7 +34149,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `frameio-frameiodrive.yml`
-- **URL**: https://drive.frame.io/releases/stable/win32/x64/Frame.io%20Drive%201.16.0%20Setup.exe
+- **URL**: https://drive.frame.io/releases/stable/win32/x64/Frame.io%20Drive%201.17.0%20Setup.exe
 
 #### framer-framer
 
@@ -34293,7 +34536,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `frontapp-front.yml`
-- **URL**: https://dl.frontapp.com/desktop/builds/3.83.1/Front-user-3.83.1.exe
+- **URL**: https://dl.frontapp.com/desktop/builds/3.84.1/Front-user-3.84.1.exe
 
 #### frontesque-scrcpy-
 
@@ -34554,7 +34797,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `g0orx-hpsdr-rs.yml`
-- **URL**: https://github.com/g0orx/hpsdr-rs/releases/download/v0.18.0/hpsdr-rs-0.18.0-x86_64.msi
+- **URL**: https://github.com/g0orx/hpsdr-rs/releases/download/v0.18.1/hpsdr-rs-0.18.1-x86_64.msi
 
 #### g0rocks-cab
 
@@ -34744,6 +34987,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `galacius-galacius.yml`
 - **URL**: https://github.com/galacius/galacius/releases/download/v1.3.5/galacius-windows-amd64.exe
+
+#### galenblakeman-winmon
+
+- **Source**: winget
+- **Name**: galenblakeman-winmon
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `galenblakeman-winmon.yml`
+- **URL**: https://github.com/galenblakeman/WinMon/releases/download/v6.1.1/WinMon-6.1.1-Setup-x64.exe
 
 #### gallitomz-capsnotify
 
@@ -35877,7 +36129,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `github-copilot.yml`
-- **URL**: https://github.com/github/copilot-cli/releases/download/v1.0.126/copilot-x64.msi
+- **URL**: https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-x64.msi
 
 #### github-copilotapp
 
@@ -35976,7 +36228,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `gitrevenge-gitrevenge.yml`
-- **URL**: https://github.com/Git-Revenge/GitRevenge/releases/download/v1.2.3/GitRevenge-1.2.3-windows-amd64-installer.exe
+- **URL**: https://github.com/Git-Revenge/GitRevenge/releases/download/v1.3.0/GitRevenge-1.3.0-windows-amd64-installer.exe
 
 #### gitstudiohq-gitstudio
 
@@ -36507,7 +36759,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `gohide-gohide.yml`
-- **URL**: https://github.com/gohide/GoHide/releases/download/v6.8.7/gohide-6.8.7-win-Setup.exe
+- **URL**: https://github.com/gohide/GoHide/releases/download/v6.8.8/gohide-6.8.8-win-Setup.exe
 
 #### golang-go
 
@@ -36669,7 +36921,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `google-chrome-canary.yml`
-- **URL**: https://dl.google.com/release2/chrome/acgknhmgdnlvcg3qrjomtkzc7k6q_161.0.8218.0/161.0.8218.0_chrome_installer_uncompressed.exe
+- **URL**: https://dl.google.com/release2/chrome/achhjpyizwnsl7tyy64wsllccheq_161.0.8219.4/161.0.8219.4_chrome_installer_uncompressed.exe
 
 #### google-chrome-dev-exe
 
@@ -37281,7 +37533,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `granola-granola.yml`
-- **URL**: https://dr2v7l5emb758.cloudfront.net/7.934.1/Granola-7.934.1-win-x64.exe
+- **URL**: https://dr2v7l5emb758.cloudfront.net/7.934.3/Granola-7.934.3-win-x64.exe
 
 #### graphcool-graphqlplayground
 
@@ -38226,7 +38478,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `hancocktechnologies-aikonic.yml`
-- **URL**: https://aikonic.app/download/Aikonic_1.1.34_x64_en-US.msi
+- **URL**: https://aikonic.app/download/Aikonic_1.1.52_x64_en-US.msi
 
 #### handbrake-handbrake
 
@@ -38568,7 +38820,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `heartached-noctis.yml`
-- **URL**: https://github.com/heartached/Noctis/releases/download/v1.6.8/Noctis-v1.6.8-Setup.exe
+- **URL**: https://github.com/heartached/Noctis/releases/download/v1.8.0/Noctis-v1.8.0-Setup.exe
 
 #### heartbeatchat-heartbeat
 
@@ -39072,7 +39324,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `hex-dump-perihub.yml`
-- **URL**: https://github.com/hex-dump/perihub/releases/download/v0.13.0/PeriHub_0.13.0_x64-setup.exe
+- **URL**: https://github.com/hex-dump/perihub/releases/download/v0.14.0/PeriHub_0.14.0_x64-setup.exe
 
 #### hex-mirrorforphotoshopserver
 
@@ -39594,7 +39846,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `hongfaqiu-stratamanager.yml`
-- **URL**: https://github.com/hongfaqiu/strata-manager/releases/download/v0.2.66/Strata.Manager_0.2.66_x64-setup.exe
+- **URL**: https://github.com/hongfaqiu/strata-manager/releases/download/v0.2.67/Strata.Manager_0.2.67_x64-setup.exe
 
 #### hongfeiyucode-deepseekharnessdesktop
 
@@ -39657,7 +39909,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `hoptodesk-hoptodesk.yml`
-- **URL**: https://dl.hoptodesk.com/releases/1.46.94/HopToDesk64.exe
+- **URL**: https://dl.hoptodesk.com/releases/1.46.98/HopToDesk64.exe
 
 #### horacemaxwell-horosa
 
@@ -41250,7 +41502,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `ihou-diffcode.yml`
-- **URL**: https://github.com/ihou/DiffCode/releases/download/v0.36.0/DiffCode-Setup-x64.exe
+- **URL**: https://github.com/ihou/DiffCode/releases/download/v0.37.0/DiffCode-Setup-x64.exe
 
 #### ije-ije
 
@@ -43050,7 +43302,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `jabref-jabref.yml`
-- **URL**: https://github.com/JabRef/jabref/releases/download/v5.9/JabRef-5.9.msi
+- **URL**: https://github.com/JabRef/jabref/releases/download/v6.0/JabRef-6.0.msi
 
 #### jackaopen-jatubeplayer
 
@@ -43401,7 +43653,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `jamescupps-slate.yml`
-- **URL**: https://github.com/jamesccupps/Slate/releases/download/v0.23.0/Slate.exe
+- **URL**: https://github.com/jamesccupps/Slate/releases/download/v0.24.0/Slate.exe
 
 #### jamestsang-nettune
 
@@ -43977,7 +44229,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `java-mx-bitchat.yml`
-- **URL**: https://github.com/Java-Mx/bitchat-rustpy/releases/download/v0.5.1/BitChat-0.5.1-windows-x64.exe
+- **URL**: https://github.com/Java-Mx/bitchat-rustpy/releases/download/v0.6.0/BitChat-0.6.0-windows-x64.exe
 
 #### jawhitti-intercal64
 
@@ -44904,7 +45156,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `jgraph-draw.yml`
-- **URL**: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows-installer.exe
+- **URL**: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-32.8.8-windows-installer.exe
 
 #### jhen0409-reactnativedebugger
 
@@ -45381,7 +45633,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `joaocrv-aquila.yml`
-- **URL**: https://github.com/JoaoCrv/Aquila/releases/download/v2.3.0/Aquila-win-Setup.exe
+- **URL**: https://github.com/JoaoCrv/Aquila/releases/download/v2.8.0/Aquila-win-Setup.exe
 
 #### joaopedro-atelieadmin
 
@@ -45751,6 +46003,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `jriver-mediacenter.yml`
 - **URL**: https://files.jriver-cdn.com/mediacenter/channels/v31/stable/MediaCenter310087-x64.exe
+
+#### jrpersonal-spacemonger
+
+- **Source**: winget
+- **Name**: jrpersonal-spacemonger
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `jrpersonal-spacemonger.yml`
+- **URL**: https://github.com/JRpersonal/spacemonger/releases/download/v1.4.8/SpaceMonger-x64.exe
 
 #### jrpersonal-streborn
 
@@ -46218,7 +46479,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `jvondev-apposition.yml`
-- **URL**: https://github.com/jvondev/apposition-releases/releases/download/v1.5.0/Apposition-win-Setup.exe
+- **URL**: https://github.com/jvondev/apposition-releases/releases/download/v1.5.1/Apposition-win-Setup.exe
 
 #### jvonscheidt-ibkr-etaxstatement
 
@@ -46616,6 +46877,15 @@ Total entries processed: 11276
 - **File**: `karingx-karing.yml`
 - **URL**: https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_windows_x64.exe
 
+#### karlkauc-freexmltoolkit
+
+- **Source**: winget
+- **Name**: karlkauc-freexmltoolkit
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `karlkauc-freexmltoolkit.yml`
+- **URL**: https://github.com/karlkauc/FreeXmlToolkit/releases/download/v3.2.0/FreeXmlToolkit-x64-3.2.0.msi
+
 #### karlstav-cava
 
 - **Source**: winget
@@ -46624,6 +46894,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `karlstav-cava.yml`
 - **URL**: https://github.com/karlstav/cava/releases/download/1.0.0/cava_win_x64_install.msi
+
+#### karmanya007-diorama
+
+- **Source**: winget
+- **Name**: karmanya007-diorama
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `karmanya007-diorama.yml`
+- **URL**: https://github.com/karmanya007/Diorama/releases/download/v1.2.0/Diorama_1.2.0_x64-setup.exe
 
 #### karnyadavdev-fontwizard
 
@@ -46857,7 +47136,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kde-blinken.yml`
-- **URL**: https://cdn.kde.org/ci-builds/education/blinken/master/windows/blinken-master-901-windows-cl-msvc2022-x86_64.exe
+- **URL**: https://cdn.kde.org/ci-builds/education/blinken/master/windows/blinken-master-913-windows-cl-msvc2026-x86_64.exe
 
 #### kde-bomber
 
@@ -46938,7 +47217,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kde-falkon-nightly.yml`
-- **URL**: https://cdn.kde.org/ci-builds/network/falkon/master/windows/falkon-master-2885-windows-cl-msvc2022-x86_64.exe
+- **URL**: https://cdn.kde.org/ci-builds/network/falkon/master/windows/falkon-master-2893-windows-cl-msvc2026-x86_64.exe
 
 #### kde-falkon
 
@@ -47019,7 +47298,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kde-kaidan.yml`
-- **URL**: https://cdn.kde.org/ci-builds/network/kaidan/master/windows/kaidan-master-7637-windows-cl-msvc2026-x86_64.exe
+- **URL**: https://cdn.kde.org/ci-builds/network/kaidan/master/windows/kaidan-master-7663-windows-cl-msvc2026-x86_64.exe
 
 #### kde-kalarm
 
@@ -47055,7 +47334,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kde-kasts.yml`
-- **URL**: https://cdn.kde.org/ci-builds/multimedia/kasts/release-26.12/windows/kasts-release_26.12-5113-windows-cl-msvc2026-x86_64.exe
+- **URL**: https://cdn.kde.org/ci-builds/multimedia/kasts/release-26.12/windows/kasts-release_26.12-5141-windows-cl-msvc2026-x86_64.exe
 
 #### kde-kate
 
@@ -47307,7 +47586,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kde-konsole.yml`
-- **URL**: https://cdn.kde.org/ci-builds/utilities/konsole/master/windows/konsole-master-5547-windows-cl-msvc2026-x86_64.exe
+- **URL**: https://cdn.kde.org/ci-builds/utilities/konsole/master/windows/konsole-master-5548-windows-cl-msvc2026-x86_64.exe
 
 #### kde-kontact
 
@@ -47451,7 +47730,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kde-lokalize.yml`
-- **URL**: https://cdn.kde.org/ci-builds/sdk/lokalize/release-26.12/windows/lokalize-release_26.12-3263-windows-cl-msvc2026-x86_64.exe
+- **URL**: https://cdn.kde.org/ci-builds/sdk/lokalize/release-26.12/windows/lokalize-release_26.12-3274-windows-cl-msvc2026-x86_64.exe
 
 #### kde-lskat
 
@@ -47478,7 +47757,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kde-marknote.yml`
-- **URL**: https://cdn.kde.org/ci-builds/office/marknote/master/windows/marknote-master-2119-windows-cl-msvc2026-x86_64.exe
+- **URL**: https://cdn.kde.org/ci-builds/office/marknote/master/windows/marknote-master-2131-windows-cl-msvc2026-x86_64.exe
 
 #### kde-minuet
 
@@ -47622,7 +47901,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kdlbs-kandev.yml`
-- **URL**: https://github.com/kdlbs/kandev/releases/download/v0.108.0/kandev-desktop-windows-x64-Kandev_0.108.0_x64-setup.exe
+- **URL**: https://github.com/kdlbs/kandev/releases/download/v0.109.0/kandev-desktop-windows-x64-Kandev_0.109.0_x64-setup.exe
 
 #### keberds-unslip
 
@@ -47865,7 +48144,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `keshav-madhav-tidewall.yml`
-- **URL**: https://github.com/Keshav-Madhav/tidewall/releases/download/v1.6.2/Tidewall-win-x64-Setup.exe
+- **URL**: https://github.com/Keshav-Madhav/tidewall/releases/download/v1.7.0/Tidewall-win-x64-Setup.exe
 
 #### keskiyo-kesvio
 
@@ -48011,6 +48290,15 @@ Total entries processed: 11276
 - **File**: `keymasterpro-keymasterpro.yml`
 - **URL**: https://github.com/zsanya322-maker/keymaster-pro/releases/download/v0.5.1/KeyMaster-Pro_0.5.1_x64-setup.exe
 
+#### keymetricsoftware-duplicatefiledetective
+
+- **Source**: winget
+- **Name**: keymetricsoftware-duplicatefiledetective
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `keymetricsoftware-duplicatefiledetective.yml`
+- **URL**: https://www.duplicatedetective.com/Content/download/v8.1.62.0/DFD8-Setup.exe
+
 #### keymetricsoftware-foldersizes
 
 - **Source**: winget
@@ -48019,6 +48307,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `keymetricsoftware-foldersizes.yml`
 - **URL**: https://www.foldersizes.com/content/download/10.3.90.0/fs10-setup.exe
+
+#### keymetricsoftware-permissionsreporter
+
+- **Source**: winget
+- **Name**: keymetricsoftware-permissionsreporter
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `keymetricsoftware-permissionsreporter.yml`
+- **URL**: https://www.permissionsreporter.com/content/download/5.12.724.0/pr-setup.exe
 
 #### keynub-licdtool
 
@@ -48055,6 +48352,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `keysight-softwaremanagerutility.yml`
 - **URL**: https://artifactoryext01.keysight.com/artifactory/kal-external/KeysightSoftwareManagerUtility/KeysightSoftwareManagerUtility-7.9.1-windows.exe
+
+#### keytos-keytosconnect
+
+- **Source**: winget
+- **Name**: keytos-keytosconnect
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `keytos-keytosconnect.yml`
+- **URL**: https://download.keytos.io/keytos-connect/main/Windows/KeytosConnect-2.1.4.msi
 
 #### keyworks-wxuieditor
 
@@ -48252,7 +48558,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kindabrazy-lynxhub.yml`
-- **URL**: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-win_x64-Setup.exe
+- **URL**: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-win_x64-Setup.exe
 
 #### kindel-mcec
 
@@ -48388,6 +48694,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `kir-szafirhost.yml`
 - **URL**: https://cdn.elektronicznypodpis.pl/SzafirHost/szafirhost.msi
+
+#### kiramei-baastauri
+
+- **Source**: winget
+- **Name**: kiramei-baastauri
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `kiramei-baastauri.yml`
+- **URL**: https://github.com/Kiramei/baas-tauri/releases/download/v0.0.9/BAAS.Tauri_0.0.9_x64-setup.exe
 
 #### kiri603-kirireadest
 
@@ -48576,7 +48891,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `knarrly-armadillotv.yml`
-- **URL**: https://github.com/knarrlyllc/armadillotv-download/releases/download/v0.7.4/ArmadilloTV-Setup-0.7.4.exe
+- **URL**: https://github.com/Knarrly-LLC/armadillotv-download/releases/download/v0.7.90/ArmadilloTV-Setup-0.7.90.exe
 
 #### knifelemon-filee
 
@@ -48666,7 +48981,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kom1sh-mediachef.yml`
-- **URL**: https://github.com/Kom1sh/mediachef/releases/download/v0.8.8/MediaChef_0.8.8_x64-setup.exe
+- **URL**: https://github.com/Kom1sh/mediachef/releases/download/v1.0.0/MediaChef_1.0.0_x64-setup.exe
 
 #### kongkong-asklink
 
@@ -48864,7 +49179,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `kraken-krakendesktop.yml`
-- **URL**: https://desktop-downloads.kraken.com/d937e619d82f3e6d0693b6d86c3bfbaeb4998b21/KrakenDesktopInstaller.msi
+- **URL**: https://desktop-downloads.kraken.com/144c5193ce6a077875b3889bb5c8ab3363189cf4/KrakenDesktopInstaller.msi
 
 #### kramo-cartridges
 
@@ -49514,6 +49829,15 @@ Total entries processed: 11276
 - **File**: `kymoto-innoscriptstudio.yml`
 - **URL**: https://www.kymoto.org/downloads/ISStudio_Latest.exe
 
+#### kz6fittycent-desktopscriptures
+
+- **Source**: winget
+- **Name**: kz6fittycent-desktopscriptures
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `kz6fittycent-desktopscriptures.yml`
+- **URL**: https://github.com/kz6fittycent/Desktop-Scriptures/releases/download/v2.3.4/Desktop-Scriptures-2.3.4-windows-x64-setup.exe
+
 #### l0ng-ai-tty7
 
 - **Source**: winget
@@ -49620,7 +49944,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `laijiangfeng-fynvra.yml`
-- **URL**: https://github.com/LAIJiangFeng/fynvra/releases/download/v0.1.58/Fynvra-0.1.58-x64-setup.exe
+- **URL**: https://github.com/LAIJiangFeng/fynvra/releases/download/v0.1.60/Fynvra-0.1.60-x64-setup.exe
 
 #### laike9m-theysay
 
@@ -49701,7 +50025,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `lancommander-launcher.yml`
-- **URL**: https://github.com/LANCommander/LANCommander/releases/download/v2.2.1/LANCommander.Launcher-2.2.1-x64-Setup.exe
+- **URL**: https://github.com/LANCommander/LANCommander/releases/download/v2.2.2/LANCommander.Launcher-2.2.2-x64-Setup.exe
 
 #### lancommander-server
 
@@ -49710,7 +50034,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `lancommander-server.yml`
-- **URL**: https://github.com/LANCommander/LANCommander/releases/download/v2.2.1/LANCommander.Server-2.2.1-x64-Setup.exe
+- **URL**: https://github.com/LANCommander/LANCommander/releases/download/v2.2.2/LANCommander.Server-2.2.2-x64-Setup.exe
 
 #### lando-lando
 
@@ -50251,6 +50575,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `lencx-noi.yml`
 - **URL**: https://github.com/lencx/Noi/releases/download/v1.1.0/Noi-1.1.0.Setup.exe
+
+#### lendarixon-lindaprobe
+
+- **Source**: winget
+- **Name**: lendarixon-lindaprobe
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `lendarixon-lindaprobe.yml`
+- **URL**: https://github.com/Lendarixon/Linda-Probe/releases/download/v2.0.0/LindaProbe-Setup-2.0.0.exe
 
 #### lengockhoa-laragon
 
@@ -51249,7 +51582,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `lixiansenqwq-nomo.yml`
-- **URL**: https://github.com/nomo-md/nomo/releases/download/v0.7.8/Nomo_0.7.8_x64-setup.exe
+- **URL**: https://github.com/nomo-md/nomo/releases/download/v0.7.9/Nomo_0.7.9_x64-setup.exe
 
 #### lizardbyte-sunshine
 
@@ -52266,7 +52599,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `lukilabs-craft.yml`
-- **URL**: https://res.craft.do/windows-app/Craft%20Installer%203.7.5.exe
+- **URL**: https://res.craft.do/windows-app/Craft%20Installer%203.7.6.exe
 
 #### lumen-lumen
 
@@ -52329,7 +52662,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `lunarwerxs-sagethumbs2k.yml`
-- **URL**: https://github.com/LunarWerxs/SageThumbs-2k/releases/download/v5.7.0/SageThumbs2K-Setup-5.7.0.exe
+- **URL**: https://github.com/LunarWerxs/SageThumbs-2k/releases/download/v6.0.0/SageThumbs2K-Setup-6.0.0.exe
 
 #### lunasans-movieshelf
 
@@ -52734,7 +53067,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `macronaut-macronaut.yml`
-- **URL**: https://github.com/gtjevptje/Macronaut/releases/download/v2.5.4/Macronaut.exe
+- **URL**: https://github.com/gtjevptje/Macronaut/releases/download/v2.5.5/Macronaut.exe
 
 #### maddada-ghostex
 
@@ -52743,7 +53076,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `maddada-ghostex.yml`
-- **URL**: https://github.com/maddada/Ghostex/releases/download/v13.2.0/ghostex-13.2.0-windows-x64.exe
+- **URL**: https://github.com/maddada/Ghostex/releases/download/v13.3.0/ghostex-13.3.0-windows-x64.exe
 
 #### madlinux-dssh
 
@@ -53249,6 +53582,15 @@ Total entries processed: 11276
 - **File**: `manifoldsoftwarelimited-manifoldsystem9-0-182-4.yml`
 - **URL**: https://manifold.net/updates/manifold-9.0.182.4.exe
 
+#### maniw1234-flick
+
+- **Source**: winget
+- **Name**: maniw1234-flick
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `maniw1234-flick.yml`
+- **URL**: https://github.com/Maniw1234/flick/releases/download/v2.1.1/Flick-Setup.exe
+
 #### mantej-singh-stt-cli
 
 - **Source**: winget
@@ -53463,7 +53805,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `marcoml-ml-player.yml`
-- **URL**: https://github.com/marcomolinaleija/ml-player-releases/releases/download/v6.7.2/ml-player-setup-6.7.2.exe
+- **URL**: https://github.com/marcomolinaleija/ml-player-releases/releases/download/v6.8.0/ml-player-setup-6.8.0.exe
 
 #### marcosburlino-koinkat
 
@@ -53726,6 +54068,15 @@ Total entries processed: 11276
 - **File**: `martsg666-qbportweaver.yml`
 - **URL**: https://github.com/martsg666/qbPortWeaver/releases/download/v2.7.1/qbPortWeaver_2.7.1_Setup.msi
 
+#### marwanelhawary-notivo
+
+- **Source**: winget
+- **Name**: marwanelhawary-notivo
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `marwanelhawary-notivo.yml`
+- **URL**: https://github.com/Melhawary21/molahazati/releases/download/v1.2.2/StickyNotes-Setup-1.2.2-x64.exe
+
 #### masaodev-quick-dash-launcher
 
 - **Source**: winget
@@ -53832,7 +54183,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `matrixaxon-axon.yml`
-- **URL**: https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.6/Axon_0.3.6_x64-setup.exe
+- **URL**: https://github.com/matrix-axon/matrix-axon/releases/download/v0.3.7/Axon_0.3.7_x64-setup.exe
 
 #### matro-4kwallpaperchanger
 
@@ -53904,7 +54255,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mattjcoles-lgtmaybe.yml`
-- **URL**: https://github.com/MattJColes/lgtmaybe/releases/download/lgtmaybe-v3.2.0/lgtmaybe-3.2.0-windows-x86_64.exe
+- **URL**: https://github.com/MattJColes/lgtmaybe/releases/download/lgtmaybe-v4.1.1/lgtmaybe-4.1.1-windows-x86_64.exe
 
 #### mattkirkland-chirpity
 
@@ -54525,7 +54876,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `megamega39-karikari.yml`
-- **URL**: https://github.com/megamega39/karikari/releases/download/v1.7.2/karikari-1.7.2-setup.exe
+- **URL**: https://github.com/megamega39/karikari/releases/download/v1.8.1/karikari-1.8.1-setup.exe
 
 #### mehdi-appmehdi
 
@@ -54912,7 +55263,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mf-nexusshell.yml`
-- **URL**: https://github.com/Mohammedkhaled96/NexusShell/releases/download/v4.1.1/NexusShell_Silent_Setup.exe
+- **URL**: https://github.com/Mohammedkhaled96/NexusShell/releases/download/v4.1.2/NexusShell_Silent_Setup.exe
 
 #### mfl28-boundingboxeditor
 
@@ -54930,7 +55281,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mg-chao-snow-shot.yml`
-- **URL**: https://github.com/mg-chao/snow-shot/releases/download/v1.8.7_snow-shot/snow-shot-1.8.7-windows-x64-offline.exe
+- **URL**: https://github.com/mg-chao/snow-shot/releases/download/v1.8.8_snow-shot/snow-shot-1.8.8-windows-x64-offline.exe
 
 #### mgth-littlebigmouse
 
@@ -56091,7 +56442,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `microsoft-dynamics365contactcenterdesktop.yml`
-- **URL**: https://download.microsoft.com/download/f3345b6d-1ff0-4706-9bde-8b5d83be4b48/Microsoft.Dynamics.CompanionApp.Installer.msi
+- **URL**: https://download.microsoft.com/download/66f92d0c-2ff6-4843-aaa0-6320b8184ee5/Microsoft.Dynamics.CompanionApp.Installer.msi
 
 #### microsoft-edge-beta
 
@@ -56127,7 +56478,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `microsoft-edgewebview2runtime.yml`
-- **URL**: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c9f98371-ad68-4ab8-b2d1-35c992a924bd/MicrosoftEdgeWebView2RuntimeInstallerX64.exe
+- **URL**: https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/43207df9-e138-4c66-b6d4-73b5f82d6702/MicrosoftEdgeWebView2RuntimeInstallerX64.exe
 
 #### microsoft-enterprisestateclassify
 
@@ -56595,7 +56946,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `microsoft-powerbi.yml`
-- **URL**: https://download.microsoft.com/download/8/8/0/880BCA75-79DD-466A-927D-1ABF1F5454B0/PBIDesktopSetup-2026-11_x64.exe
+- **URL**: https://download.microsoft.com/download/8/8/0/880BCA75-79DD-466A-927D-1ABF1F5454B0/PBIDesktopSetup-2026-12_x64.exe
 
 #### microsoft-powerbireportbuilder
 
@@ -56739,7 +57090,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `microsoft-safetyscanner.yml`
-- **URL**: https://definitionupdates.microsoft.com/packages/content/msert.exe?packageType=Scanner&packageVersion=1.465.96.0&arch=amd64
+- **URL**: https://definitionupdates.microsoft.com/packages/content/msert.exe?packageType=Scanner&packageVersion=1.467.6.0&arch=amd64
 
 #### microsoft-sbomtool
 
@@ -57603,7 +57954,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mikf-gallery-dl-nightly.yml`
-- **URL**: https://github.com/gdl-org/builds/releases/download/2026.12.11/gallery-dl_windows.exe
+- **URL**: https://github.com/gdl-org/builds/releases/download/2026.12.15/gallery-dl_windows.exe
 
 #### mikf-gallery-dl
 
@@ -58332,7 +58683,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mochinek0-dshdesktop.yml`
-- **URL**: https://github.com/MochiNek0/dsh-desktop/releases/download/v0.1.36/dsh-desktop_0.1.36_x64-setup.exe
+- **URL**: https://github.com/MochiNek0/dsh-desktop/releases/download/v0.1.38/dsh-desktop_0.1.38_x64-setup.exe
 
 #### mochocyang-qmai
 
@@ -58629,7 +58980,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mongodb-compass-full.yml`
-- **URL**: https://github.com/mongodb-js/compass/releases/download/v1.53.4/mongodb-compass-1.53.4-win32-x64.msi
+- **URL**: https://github.com/mongodb-js/compass/releases/download/v1.54.0/mongodb-compass-1.54.0-win32-x64.msi
 
 #### mongodb-compass-isolated
 
@@ -58638,7 +58989,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mongodb-compass-isolated.yml`
-- **URL**: https://github.com/mongodb-js/compass/releases/download/v1.53.4/mongodb-compass-isolated-1.53.4-win32-x64.msi
+- **URL**: https://github.com/mongodb-js/compass/releases/download/v1.54.0/mongodb-compass-isolated-1.54.0-win32-x64.msi
 
 #### mongodb-compass-readonly
 
@@ -58647,7 +58998,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mongodb-compass-readonly.yml`
-- **URL**: https://github.com/mongodb-js/compass/releases/download/v1.53.4/mongodb-compass-readonly-1.53.4-win32-x64.msi
+- **URL**: https://github.com/mongodb-js/compass/releases/download/v1.54.0/mongodb-compass-readonly-1.54.0-win32-x64.msi
 
 #### mongodb-databasetools
 
@@ -58872,7 +59223,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `moonshotai-kimicodedesktop.yml`
-- **URL**: https://code.kimi.com/kimi-code/desktop/binaries/1.7.0/KimiCode-1.7.0-win-x64.exe
+- **URL**: https://code.kimi.com/kimi-code/desktop/binaries/1.7.1/KimiCode-1.7.1-win-x64.exe
 
 #### moonsworth-lunarclient
 
@@ -58953,7 +59304,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `morgen-morgen.yml`
-- **URL**: https://download.todesktop.com/210203cqcj00tw1/Morgen%20Setup%204.6.0%20-%20Build%202612079c7y46c3m-x64.exe
+- **URL**: https://download.todesktop.com/210203cqcj00tw1/Morgen%20Setup%204.6.1%20-%20Build%202612131wdrz5hux-x64.exe
 
 #### moritzbunkus-mkvtoolnix
 
@@ -63725,6 +64076,15 @@ Total entries processed: 11276
 - **File**: `murray17-rovaiai.yml`
 - **URL**: https://github.com/murray17/rovai-ai/releases/download/v0.5.9/Rovai-AI-0.5.9-x64.exe
 
+#### musahibrahim-netshare
+
+- **Source**: winget
+- **Name**: musahibrahim-netshare
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `musahibrahim-netshare.yml`
+- **URL**: https://netshare421.netlify.app/downloads/NetShare-4.2.1-Setup.exe
+
 #### muse-musehub
 
 - **Source**: winget
@@ -63777,7 +64137,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `muutot-clipboard.yml`
-- **URL**: https://github.com/muutot/Clipboard/releases/download/v1.8.6/Clipboard_1.8.6_x64-setup.exe
+- **URL**: https://github.com/muutot/Clipboard/releases/download/v1.8.7/Clipboard_1.8.7_x64-setup.exe
 
 #### mvdan-shfmt
 
@@ -63804,7 +64164,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `mwo-dk-coxswain.yml`
-- **URL**: https://github.com/mwo-dk/coxswain/releases/download/v2.39.0/Coxswain_2.39.0_x64-setup.exe
+- **URL**: https://github.com/mwo-dk/coxswain/releases/download/v2.40.0/Coxswain_2.40.0_x64-setup.exe
 
 #### myagmb28dev-windexbar
 
@@ -64992,7 +65352,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `netsdk-s3browser.yml`
-- **URL**: https://s3browser.com/download/s3browser-13-6-9.exe
+- **URL**: https://s3browser.com/download/s3browser-13-7-9.msi
 
 #### netsecwall-netsecwall
 
@@ -65010,7 +65370,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `netsentinel-netsentinel.yml`
-- **URL**: https://github.com/ossianericson/netsentinel/releases/download/v2.7.4/NetSentinel-Setup-2.7.4.exe
+- **URL**: https://github.com/ossianericson/netsentinel/releases/download/v2.7.5/NetSentinel-Setup-2.7.5.exe
 
 #### nettracex-tui
 
@@ -65028,7 +65388,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `networkoptix-nxmeta-bundle.yml`
-- **URL**: https://updates.networkoptix.com/default/42921/windows/nxwitness-bundle-6.1.2.42921-windows_x64.exe
+- **URL**: https://updates.networkoptix.com/default/43821/windows/nxwitness-bundle-6.1.4.43821-windows_x64.exe
 
 #### networkoptix-nxmeta-client
 
@@ -65037,7 +65397,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `networkoptix-nxmeta-client.yml`
-- **URL**: https://updates.networkoptix.com/default/42921/windows/nxwitness-client-6.1.2.42921-windows_x64.exe
+- **URL**: https://updates.networkoptix.com/default/43821/windows/nxwitness-client-6.1.4.43821-windows_x64.exe
 
 #### networkoptix-nxmeta-server
 
@@ -65046,7 +65406,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `networkoptix-nxmeta-server.yml`
-- **URL**: https://updates.networkoptix.com/default/42921/windows/nxwitness-server-6.1.2.42921-windows_x64.exe
+- **URL**: https://updates.networkoptix.com/default/43821/windows/nxwitness-server-6.1.4.43821-windows_x64.exe
 
 #### networkoptix-nxwitness-bundle
 
@@ -65874,7 +66234,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `niko1221-strata.yml`
-- **URL**: https://github.com/Niko1221/Strata/releases/download/v0.2.31/Strata-0.2.31-windows-x64-setup.exe
+- **URL**: https://github.com/Niko1221/Strata/releases/download/v0.2.32/Strata-0.2.32-windows-x64-setup.exe
 
 #### nikolapeja6-whatsprintisitwallpaper
 
@@ -66261,7 +66621,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `nofaff-installerclean.yml`
-- **URL**: https://github.com/no-faff/InstallerClean/releases/download/v3.8.0/InstallerClean-3.8.0-setup.exe
+- **URL**: https://github.com/no-faff/InstallerClean/releases/download/v3.9.0/InstallerClean-3.9.0-setup.exe
 
 #### nofayz-zuno
 
@@ -66288,7 +66648,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `nohuto-regkit.yml`
-- **URL**: https://github.com/nohuto/regkit/releases/download/V1.0.2.0/RegKit-Setup-1.0.2.0-x64.exe
+- **URL**: https://github.com/nohuto/regkit/releases/download/v1.2.0/RegKit-Setup-1.2.0-x64.exe
 
 #### noirarchitects-ncored
 
@@ -66749,6 +67109,15 @@ Total entries processed: 11276
 - **File**: `novacura-windowsclient.yml`
 - **URL**: https://public.novacura.com/public-storage/client-cloud-installers/Flow%20Connect%20-%20Windows%20Client.exe
 
+#### novadeck-novadeck
+
+- **Source**: winget
+- **Name**: novadeck-novadeck
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `novadeck-novadeck.yml`
+- **URL**: https://github.com/novadeck-org/novadeck/releases/download/v1.25.1/novadeck-win-x64-setup.exe
+
 #### novafabric-novavoice
 
 - **Source**: winget
@@ -67019,6 +67388,33 @@ Total entries processed: 11276
 - **File**: `ntwind-winsnap.yml`
 - **URL**: https://www.ntwind.com/files/WinSnap_6.3.6-setup.exe
 
+#### ntxm-browsermini
+
+- **Source**: winget
+- **Name**: ntxm-browsermini
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `ntxm-browsermini.yml`
+- **URL**: https://github.com/techxcelerate/browser-mini/releases/download/v0.1.3/NTXM_Browser_Mini_Setup_0.1.3.exe
+
+#### ntxm-kinofluxeditor
+
+- **Source**: winget
+- **Name**: ntxm-kinofluxeditor
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `ntxm-kinofluxeditor.yml`
+- **URL**: https://github.com/ntxmproducts/kinoflux-editor/releases/download/v0.1.2/KinoFlux-Editor-Setup-0.1.2-x64.exe
+
+#### ntxm-typemaster
+
+- **Source**: winget
+- **Name**: ntxm-typemaster
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `ntxm-typemaster.yml`
+- **URL**: https://github.com/typemaster-by-ntxm/typemaster/releases/download/v0.1.2/TypeMaster_0.1.2_x64_en-US.msi
+
 #### nuand-bladerf
 
 - **Source**: winget
@@ -67152,7 +67548,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `nuphos-nuphos.yml`
-- **URL**: https://nuphos-releases.s3.amazonaws.com/desktop/Nuphos-0.163.0-x64.exe
+- **URL**: https://nuphos-releases.s3.amazonaws.com/desktop/Nuphos-0.167.0-x64.exe
 
 #### nurkamol-seoaudit
 
@@ -67647,7 +68043,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `octonove-capturapro.yml`
-- **URL**: https://github.com/Octonove/capturapro/releases/download/v1.1.0/CapturaPro-Setup.exe
+- **URL**: https://github.com/Octonove/capturapro/releases/download/v1.1.1/CapturaPro-Setup.exe
 
 #### octonove-capturastudio
 
@@ -67656,7 +68052,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `octonove-capturastudio.yml`
-- **URL**: https://github.com/Octonove/capturastudio/releases/download/v1.9.3/CapturaStudio-Setup.exe
+- **URL**: https://github.com/Octonove/capturastudio/releases/download/v1.9.4/CapturaStudio-Setup.exe
 
 #### octonove-guiaclick
 
@@ -67990,6 +68386,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `okteto-okteto.yml`
 - **URL**: https://github.com/okteto/okteto/releases/download/3.9.0/okteto.exe
+
+#### okuflow-okuflow
+
+- **Source**: winget
+- **Name**: okuflow-okuflow
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `okuflow-okuflow.yml`
+- **URL**: https://github.com/Cem-Kaya/okuflow-public/releases/download/v0.4.2/OkuFlow-0.4.2-x64.msi
 
 #### okx-okx
 
@@ -68574,7 +68979,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `oo-software-safeerase-professional.yml`
-- **URL**: https://package.oo-software.com/winget/safeerase/22.0.26169/oosafeerase_22.0.26169_pro_eng_x64.msi
+- **URL**: https://package.oo-software.com/winget/safeerase/22.2.26210/oosafeerase_22.2.26210_pro_eng_x64.msi
 
 #### oo-software-safeerase-server
 
@@ -68583,7 +68988,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `oo-software-safeerase-server.yml`
-- **URL**: https://package.oo-software.com/winget/safeerase/21.3.26152/oosafeerase_21.3.26152_server_eng_x64.msi
+- **URL**: https://package.oo-software.com/winget/safeerase/22.2.26210/oosafeerase_22.2.26210_server_eng_x64.msi
 
 #### oo-software-shutup10-premium
 
@@ -68592,7 +68997,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `oo-software-shutup10-premium.yml`
-- **URL**: https://package.oo-software.com/winget/shutup10/3.7.1143/ooshutup10_3.7.1143_premium_eng_x64.msi
+- **URL**: https://package.oo-software.com/winget/shutup10/3.8.1146/ooshutup10_3.8.1146_premium_x64.msi
 
 #### oo-software-shutup10
 
@@ -68682,7 +69087,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `openaec-openpdfstudio.yml`
-- **URL**: https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/download/v2026.51.1/Open.PDF.Studio_2026.51.1_x64_user-setup.exe
+- **URL**: https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/download/v2026.51.3/Open.PDF.Studio_2026.51.3_x64_user-setup.exe
 
 #### openagentplatform-dive
 
@@ -68718,7 +69123,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `openbmb-pilotdeck.yml`
-- **URL**: https://github.com/OpenBMB/PilotDeck/releases/download/v2026.12.14/PilotDeck-2026.1214.0-win-x64-setup.exe
+- **URL**: https://github.com/OpenBMB/PilotDeck/releases/download/v2026.12.15/PilotDeck-2026.1215.0-win-x64-setup.exe
 
 #### openboxlab-raidrive-managed
 
@@ -69501,7 +69906,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `openscad-openscad-nightly.yml`
-- **URL**: https://files.openscad.org/snapshots/OpenSCAD-2026.12.12-x86-64-Installer.exe
+- **URL**: https://files.openscad.org/snapshots/OpenSCAD-2026.12.14-x86-64-Installer.exe
 
 #### openscad-openscad
 
@@ -69636,7 +70041,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `opentubex-opentubex.yml`
-- **URL**: https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.38.6-beta/opentubex-0.38.6-beta-setup-x64.exe
+- **URL**: https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.38.7-beta/opentubex-0.38.7-beta-setup-x64.exe
 
 #### openutv-openutvdeps
 
@@ -69771,7 +70176,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `opera-operaair.yml`
-- **URL**: https://get.geo.opera.com/pub/opera_air/141.0.6089.66/win/Opera_Air_141.0.6089.66_Setup_x64.exe
+- **URL**: https://get.geo.opera.com/pub/opera_air/142.0.6098.38/win/Opera_Air_142.0.6098.38_Setup_x64.exe
 
 #### opera-operagx
 
@@ -70239,7 +70644,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `oscillicious-rocketstreamingaudioserver.yml`
-- **URL**: https://www.rocketbroadcaster.com/streaming-audio-server/downloads/win64/rsas-1.0.7-win64.exe
+- **URL**: https://www.rocketbroadcaster.com/streaming-audio-server/downloads/win64/rsas-1.0.9-win64.exe
 
 #### osgeo-geoserver
 
@@ -70761,7 +71166,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `packetthrower-zorite.yml`
-- **URL**: https://github.com/packetThrower/zorite/releases/download/v0.15.0/Zorite_0.15.0_amd64_en-US.msi
+- **URL**: https://github.com/packetThrower/zorite/releases/download/v0.16.0/Zorite_0.16.0_amd64_en-US.msi
 
 #### paddim8-kalker
 
@@ -71033,6 +71438,15 @@ Total entries processed: 11276
 - **File**: `paranoiaworks-pfte.yml`
 - **URL**: https://paranoiaworks.com/download/ParanoiaFileTextEnc-17.3.43.msi
 
+#### parpa-parpa
+
+- **Source**: winget
+- **Name**: parpa-parpa
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `parpa-parpa.yml`
+- **URL**: https://github.com/Xzorez/Parpa/releases/download/v1.0.2/Parpa-Setup-1.0.2-x64.exe
+
 #### parr0tboy-trace
 
 - **Source**: winget
@@ -71139,7 +71553,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `passengeride-passenger.yml`
-- **URL**: https://github.com/Zaneris/passenger/releases/download/v0.5.5/Passenger-windows-x64.exe
+- **URL**: https://github.com/Zaneris/passenger/releases/download/v0.5.6/Passenger-windows-x64.exe
 
 #### passmark-osfmount
 
@@ -71607,7 +72021,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `pdq-pdqdeploy.yml`
-- **URL**: https://services.pdq.com/download/deploy-inventory/Deploy_20.2.31.0.exe
+- **URL**: https://services.pdq.com/download/deploy-inventory/Deploy_20.2.32.0.exe
 
 #### pdq-pdqinventory
 
@@ -71616,7 +72030,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `pdq-pdqinventory.yml`
-- **URL**: https://services.pdq.com/download/deploy-inventory/Inventory_20.2.31.0.exe
+- **URL**: https://services.pdq.com/download/deploy-inventory/Inventory_20.2.32.0.exe
 
 #### pearai-pearai
 
@@ -72075,7 +72489,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `picgo-picgo.yml`
-- **URL**: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.2/PicGo-3.0.2-x64.exe
+- **URL**: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-x64.exe
 
 #### picguard-picguard-pro
 
@@ -72102,7 +72516,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `pichit-pickit.yml`
-- **URL**: https://github.com/pickit-dev/pickit-desktop-releases/releases/download/v1.3.1/Pickit-Setup-1.3.1.exe
+- **URL**: https://github.com/pickit-dev/pickit-desktop-releases/releases/download/v1.3.2/Pickit-Setup-1.3.2.exe
 
 #### picocrypt-ng-picocrypt-ng
 
@@ -72498,7 +72912,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `pixpin-pixpin.yml`
-- **URL**: https://download.pixpinapp.com/PixPin_win_3.7.4.5.exe
+- **URL**: https://download.pixpinapp.com/PixPin_win_3.7.4.8.exe
 
 #### pixtalelab-pixtalesync
 
@@ -73974,7 +74388,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `primatelabs-geekbench-7.yml`
-- **URL**: https://cdn.geekbench.com/Geekbench-7.1.0-WindowsSetup.exe
+- **URL**: https://geekbench-cdn.b-cdn.net/Geekbench-7.1.2-WindowsSetup.exe
 
 #### primatelabs-geekbenchai
 
@@ -74208,7 +74622,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `prog-progdvb-free.yml`
-- **URL**: https://files4.progdvb.com/progdvb/ProgDVB7.80.1.x64.exe
+- **URL**: https://files4.progdvb.com/progdvb/ProgDVB7.80.2.x64.exe
 
 #### prog-progdvb-network
 
@@ -74856,7 +75270,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `puredevsoftware-10x.yml`
-- **URL**: https://www.puredevsoftware.com/download.php?file=10x_prev_versions/10xInstaller_1_0_565_0.exe&type=exe
+- **URL**: https://www.puredevsoftware.com/download.php?file=10x_prev_versions/10xInstaller_1_1_27_0.exe&type=exe
 
 #### puredevsoftware-framepro
 
@@ -74892,7 +75306,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `purple-purpleplus.yml`
-- **URL**: https://purpleplusinstaller.blob.core.windows.net/releases/PurplePlus-8.0.2-x64-Setup.exe
+- **URL**: https://purpleplusinstaller.blob.core.windows.net/releases/PurplePlus-8.0.3-x64-Setup.exe
 
 #### purplei2p-i2pd
 
@@ -75387,7 +75801,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `qiagen-clcgenomicsworkbench.yml`
-- **URL**: https://download.clcbio.com/clcgenomicswb/27.0.1/CLCGenomicsWorkbench_27_0_1_64.exe
+- **URL**: https://download.clcbio.com/clcgenomicswb/27.0.2/CLCGenomicsWorkbench_27_0_2_64.exe
 
 #### qiagen-clcmainworkbench
 
@@ -75396,7 +75810,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `qiagen-clcmainworkbench.yml`
-- **URL**: https://download.clcbio.com/clcmainwb/27.0.1/CLCMainWorkbench_27_0_1_64.exe
+- **URL**: https://download.clcbio.com/clcmainwb/27.0.2/CLCMainWorkbench_27_0_2_64.exe
 
 #### qiagen-clcnetworklicensemanager
 
@@ -75414,7 +75828,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `qiagen-clcservercommandlinetools.yml`
-- **URL**: https://download.clcbio.com/CLCServerCommandLineTools/27.0.1/CLCServerCommandLineTools_27_0_1.exe
+- **URL**: https://download.clcbio.com/CLCServerCommandLineTools/27.0.2/CLCServerCommandLineTools_27_0_2.exe
 
 #### qier222-yesplaymusic
 
@@ -75477,7 +75891,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `qingj01-pebble.yml`
-- **URL**: https://github.com/QingJ01/Pebble/releases/download/v0.2.1/Pebble_0.2.1_x64-setup.exe
+- **URL**: https://github.com/QingJ01/Pebble/releases/download/v0.3.0/Pebble_0.3.0_x64-setup.exe
 
 #### qingjian-qingjian
 
@@ -75522,7 +75936,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `qinjingxue-sunpack.yml`
-- **URL**: https://github.com/Qinjingxue/Sunpack/releases/download/v1.5.4/sunpack-windows-x64-v1.5.4-setup.exe
+- **URL**: https://github.com/Qinjingxue/Sunpack/releases/download/v1.5.5/sunpack-windows-x64-v1.5.5-setup.exe
 
 #### qishibo-anotherredisdesktopmanager
 
@@ -76323,7 +76737,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `rakuten-viber.yml`
-- **URL**: https://download.cdn.viber.com/desktop/windows/29.9.1/ViberSetup.msi
+- **URL**: https://download.cdn.viber.com/desktop/windows/29.9.2/ViberSetup.msi
 
 #### ralist-writerstudio
 
@@ -76332,7 +76746,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `ralist-writerstudio.yml`
-- **URL**: https://github.com/RALIST/writer-studio-releases/releases/download/v1.47.0/Writer-Studio-1.47.0-windows-amd64-installer.exe
+- **URL**: https://github.com/RALIST/writer-studio-releases/releases/download/v1.48.0/Writer-Studio-1.48.0-windows-amd64-installer.exe
 
 #### ralphk-86-playmode
 
@@ -76548,7 +76962,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `rarlab-winrar.yml`
-- **URL**: https://www.rarlab.com/rar/winrar-x64-723.exe
+- **URL**: https://www.rarlab.com/rar/winrar-x64-730.exe
 
 #### raspberrypifoundation-raspberrypiimager
 
@@ -76829,6 +77243,15 @@ Total entries processed: 11276
 - **File**: `rcmaehl-whynotwin11.yml`
 - **URL**: https://github.com/rcmaehl/WhyNotWin11/releases/download/2.7.0/WhyNotWin11.exe
 
+#### rdcdesign-audiotester2
+
+- **Source**: winget
+- **Name**: rdcdesign-audiotester2
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `rdcdesign-audiotester2.yml`
+- **URL**: https://updates.rdcdesign.com/audiotester/v2/setup/audiotester2-setup-2.2.38.1141.exe
+
 #### rdpilot-rdpilot
 
 - **Source**: winget
@@ -77088,7 +77511,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `redeyenetworks-firescudo.yml`
-- **URL**: https://download.redeyenetworks.com/firescudo/releases/latest/firescudo-win-x64-setup.exe
+- **URL**: https://download.redeyenetworks.com/firescudo/releases/0.5.0/firescudo-win-x64-setup.exe
 
 #### redeyenetworks-hopmatrix
 
@@ -78647,6 +79070,15 @@ Total entries processed: 11276
 - **File**: `roblox-robloxstudio.yml`
 - **URL**: https://setup.rbxcdn.com/RobloxStudioInstaller.exe
 
+#### robotlog-yourtune
+
+- **Source**: winget
+- **Name**: robotlog-yourtune
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `robotlog-yourtune.yml`
+- **URL**: https://github.com/robotlog/YourTune/releases/download/v1.5.1/YourTune-Setup-1.5.1.exe
+
 #### robrich999-chromium-clang-avx
 
 - **Source**: winget
@@ -79565,6 +79997,15 @@ Total entries processed: 11276
 - **File**: `runlet-runlet.yml`
 - **URL**: https://github.com/runletapp/runlet/releases/download/1.0.8/runlet_1.0.8_amd64.exe
 
+#### runmacro-runmacro
+
+- **Source**: winget
+- **Name**: runmacro-runmacro
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `runmacro-runmacro.yml`
+- **URL**: https://github.com/ngvanlong19/runmacro/releases/download/v3.3.0/RunMacroSetup-3.3.0-x64.exe
+
 #### runthewall-constly
 
 - **Source**: winget
@@ -79824,7 +80265,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `ryensx-opencodex.yml`
-- **URL**: https://github.com/RyensX/OpenCodex/releases/download/3.0.0/OpenCodex_3.0.0_Windows_x64-setup.exe
+- **URL**: https://github.com/RyensX/OpenCodex/releases/download/3.0.1/OpenCodex_3.0.1_Windows_x64.exe
 
 #### ryko-godothub
 
@@ -79932,7 +80373,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sabakihq-sabaki.yml`
-- **URL**: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-win-x64-setup.exe
+- **URL**: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-win-x64-setup.exe
 
 #### sabnzbdteam-sabnzbd
 
@@ -80049,7 +80490,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sailry-sailrycode.yml`
-- **URL**: https://github.com/sailry/sailry-code/releases/download/v0.5.2/Sailry-x86_64-pc-windows-msvc-setup.exe
+- **URL**: https://github.com/sailry/sailry-code/releases/download/v0.5.5/Sailry-x86_64-pc-windows-msvc-setup.exe
 
 #### saisandeepvaddi-tenhands
 
@@ -80834,6 +81275,15 @@ Total entries processed: 11276
 - **File**: `scanoss-sbom-workbench.yml`
 - **URL**: https://github.com/scanoss/sbom-workbench/releases/download/v1.18.4/sbom-workbench-1.18.4-win-x64.exe
 
+#### scarletjess77-kova
+
+- **Source**: winget
+- **Name**: scarletjess77-kova
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `scarletjess77-kova.yml`
+- **URL**: https://github.com/scarletjess77/kova/releases/download/v0.1.31/Kova_0.1.31_Windows.exe
+
 #### scarletkc-hatoba
 
 - **Source**: winget
@@ -80841,7 +81291,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `scarletkc-hatoba.yml`
-- **URL**: https://github.com/scarletkc/Hatoba/releases/download/v0.8.7/Hatoba_0.8.7_windows-x64-setup.exe
+- **URL**: https://github.com/scarletkc/Hatoba/releases/download/v0.8.9/Hatoba_0.8.9_windows-x64-setup.exe
 
 #### scarvalhojr-aoc-cli
 
@@ -81174,7 +81624,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sdcxb-codem.yml`
-- **URL**: https://github.com/sdcxb/codem/releases/download/v1.18.26/Codem_1.18.26_x64-setup.exe
+- **URL**: https://github.com/sdcxb/codem/releases/download/v1.18.27/Codem_1.18.27_x64-setup.exe
 
 #### sdods-sdods
 
@@ -81291,7 +81741,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `seasaltai-seameetsnaprecorder.yml`
-- **URL**: https://github.com/seameet-ai/SeaMeet-Releases/releases/download/v6.4.0/SeaMeet-AudioScreenRecorder-Windows-x64-Setup-6.4.0.exe
+- **URL**: https://github.com/seameet-ai/SeaMeet-Releases/releases/download/v6.5.0/SeaMeet-AudioScreenRecorder-Windows-x64-Setup-6.5.0.exe
 
 #### seb07-cloud-avdhealthmonitor
 
@@ -81372,7 +81822,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `secretlul-winmedic.yml`
-- **URL**: https://github.com/SecretLUL/WinMedic/releases/download/v0.9.0/winmedic-v0.9.0.exe
+- **URL**: https://github.com/SecretLUL/WinMedic/releases/download/v1.1.0/winmedic-v1.1.0.exe
 
 #### secretsoperations-sops
 
@@ -81606,7 +82056,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sensetime-officeraccoon.yml`
-- **URL**: https://sta-volc.xiaohuanxiong.com/office-agent/win/商汤小浣熊-1.3.1-x64.exe
+- **URL**: https://sta-volc.xiaohuanxiong.com/office-agent/win/商汤小浣熊-1.3.3-x64.exe
 
 #### sensetime-sowork
 
@@ -81903,7 +82353,16 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sevagjb-printview3d.yml`
-- **URL**: https://github.com/sevagjb/PrintView3D/releases/download/v0.14.3/PrintView3D-Setup.exe
+- **URL**: https://github.com/sevagjb/PrintView3D/releases/download/v0.31.0/PrintView3D-Setup.exe
+
+#### sevenam-gitraffe
+
+- **Source**: winget
+- **Name**: sevenam-gitraffe
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `sevenam-gitraffe.yml`
+- **URL**: https://github.com/sevenam/gitraffe/releases/download/v0.50.0/gitraffe-windows-amd64.exe
 
 #### sevensir888-codexcommandcenter
 
@@ -83228,6 +83687,15 @@ Total entries processed: 11276
 - **File**: `skycoin-skywire.yml`
 - **URL**: https://github.com/skycoin/skywire/releases/download/v1.3.34/skywire-installer-v1.3.34-windows-amd64.msi
 
+#### skyflash-roboxcopy
+
+- **Source**: winget
+- **Name**: skyflash-roboxcopy
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `skyflash-roboxcopy.yml`
+- **URL**: https://github.com/Skyflash/RoboXCopy/releases/download/v0.1.1/RoboXCopy.exe
+
 #### skyjake-lagrange
 
 - **Source**: winget
@@ -83559,7 +84027,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `smartsoft-smartftp.yml`
-- **URL**: https://static.smartftp.com/static/Products/Client/10.0.3338.0/x64/SmartFTP.msi
+- **URL**: https://static.smartftp.com/static/Products/Client/10.0.3340.0/x64/SmartFTP.msi
 
 #### smath-smathstudio-enterprise
 
@@ -84082,6 +84550,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `softorbits-photostampremover.yml`
 - **URL**: https://download.softorbits.com/filesNew/v/19.1/PhotoStampRemover-Setup.exe
+
+#### softorbits-sketchdrawer
+
+- **Source**: winget
+- **Name**: softorbits-sketchdrawer
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `softorbits-sketchdrawer.yml`
+- **URL**: https://download.softorbits.com/filesNew/v/13.1/SketchDrawer.exe
 
 #### softperfect-bandwidthmanager
 
@@ -84765,7 +85242,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sourcegraph-amp.yml`
-- **URL**: https://static.ampcode.com/cli/0.0.1797264054-g4f961c/amp-windows-x64-baseline.exe
+- **URL**: https://static.ampcode.com/cli/0.0.1797292858-g09cb5e/amp-windows-x64-baseline.exe
 
 #### southboundsoftware-matteshot
 
@@ -84855,7 +85332,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sparcle-boltenterprise.yml`
-- **URL**: https://github.com/SparcleHQ/sparcle.app/releases/download/v1.0.1/Bolt-Enterprise-1.0.1-x86_64-pc-windows-msvc.exe
+- **URL**: https://github.com/SparcleHQ/sparcle.app/releases/download/v1.0.2/Bolt-Enterprise-1.0.2-x86_64-pc-windows-msvc.exe
 
 #### sparklabs-openvpn-configuration-generator
 
@@ -85044,7 +85521,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `spizganed-quickbuds.yml`
-- **URL**: https://github.com/spizganed/QuickBuds/releases/download/v6.5.1/QuickBuds6.5.1-windows-x64-setup.exe
+- **URL**: https://github.com/spizganed/QuickBuds/releases/download/v6.6.2/QuickBuds6.6.2-windows-x64-setup.exe
 
 #### splawik-pytigon
 
@@ -86639,6 +87116,15 @@ Total entries processed: 11276
 - **File**: `studioxid-protopie.yml`
 - **URL**: https://release.protopie.io/ProtoPie-8.3.1-x64-Setup.exe
 
+#### studyfast-recorder
+
+- **Source**: winget
+- **Name**: studyfast-recorder
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `studyfast-recorder.yml`
+- **URL**: https://uploads.studyfast.ai/studyfast-downloads/recorder/StudyFast-Recorder-Setup-0.1.2.exe
+
 #### stuntrally-stuntrally
 
 - **Source**: winget
@@ -86844,7 +87330,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `sudorahman-ultraexplorer.yml`
-- **URL**: https://github.com/Sudo-Rahman/UltraExplorer-Releases/releases/download/v1.0.4/UltraExplorer_1.0.4_Windows_x64.exe
+- **URL**: https://github.com/Sudo-Rahman/UltraExplorer-Releases/releases/download/v1.6.0/UltraExplorer_1.6.0_Windows_x64.exe
 
 #### sufone-qawl
 
@@ -87087,7 +87573,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `supergness-codey.yml`
-- **URL**: https://github.com/SuperGness/codey/releases/download/v1.7.0/Codey-1.7.0-windows-x64-setup.exe
+- **URL**: https://github.com/SuperGness/codey/releases/download/v1.7.1/Codey-1.7.1-windows-x64-setup.exe
 
 #### superhuman-superhuman
 
@@ -87357,7 +87843,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `swift-toolchain.yml`
-- **URL**: https://download.swift.org/swift-6.4.3-release/windows10/swift-6.4.3-RELEASE/swift-6.4.3-RELEASE-windows10.exe
+- **URL**: https://download.swift.org/swift-6.4.4-release/windows10/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-windows10.exe
 
 #### swiftlaw-cli
 
@@ -87618,7 +88104,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `synology-activeprotectagent.yml`
-- **URL**: https://global.synologydownload.com/download/Utility/ActiveProtectAgent/2.0.0-0773/Windows/x86_64/Synology%20ActiveProtect%20Agent-x64-2.0.0-0773.msi
+- **URL**: https://global.synologydownload.com/download/Utility/ActiveProtectAgent/2.1.0-0818/Windows/x86_64/Synology%20ActiveProtect%20Agent-x64-2.1.0-0818.msi
 
 #### synology-beedrive
 
@@ -87726,7 +88212,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `synthetifylabs-openbot.yml`
-- **URL**: https://github.com/nightly-labs/openbot/releases/download/v0.89.0/OpenBot-0.89.0-x64.exe
+- **URL**: https://github.com/openbot-hub/openbot/releases/download/v0.90.0/OpenBot-0.90.0-x64.exe
 
 #### syntropica-studio-gsml
 
@@ -89220,7 +89706,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `tedzyzsdy-negativeencoder.yml`
-- **URL**: https://github.com/zyzsdy/NegativeEncoder/releases/download/v5.2.2.0/NegativeEncoder-5.2.2.0-win-x64-setup.exe
+- **URL**: https://github.com/zyzsdy/NegativeEncoder/releases/download/v6.0.0/NegativeEncoder-6.0.0-win-x64-setup.exe
 
 #### tegrona-tegronalite
 
@@ -89688,7 +90174,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `tenzenstudio-photonstudio.yml`
-- **URL**: https://downloads.tenzen.studio/photon/stable/win32/0.1.88/Photon-Studio-0.1.88-win-x64.exe
+- **URL**: https://downloads.tenzen.studio/photon/stable/win32/0.1.90/Photon-Studio-0.1.90-win-x64.exe
 
 #### teoslayer-shell-online
 
@@ -89733,7 +90219,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `termalin-termalin.yml`
-- **URL**: https://termal.in/download/Termalin-Setup-0.1.55.exe
+- **URL**: https://termal.in/download/Termalin-Setup-0.1.56.exe
 
 #### termaxa-termaxa
 
@@ -90381,7 +90867,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `thembatman0-apexdownloadmanager.yml`
-- **URL**: https://github.com/ThembaTman0/apex-download-manager-releases/releases/download/v1.2.4/Apex.Download.Manager_1.2.4_x64-setup.exe
+- **URL**: https://github.com/ThembaTman0/apex-download-manager-releases/releases/download/v1.2.5/Apex.Download.Manager_1.2.5_x64-setup.exe
 
 #### theoscarteam-oscar
 
@@ -91002,7 +91488,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `tianma-if-edgeever.yml`
-- **URL**: https://github.com/tianma-if/edgeever/releases/download/v2.56.0/EdgeEver-2.56.0-windows-x64.exe
+- **URL**: https://github.com/tianma-if/edgeever/releases/download/v2.57.0/EdgeEver-2.57.0-windows-x64.exe
 
 #### tianyu199509-deskbox
 
@@ -91092,7 +91578,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `tidereach-hybridadmanager.yml`
-- **URL**: https://hybridadmanager.tidereach.uk/downloads/HybridAdManager-1.2.1.msi
+- **URL**: https://hybridadmanager.tidereach.uk/downloads/HybridAdManager-1.2.2.msi
 
 #### tidycustoms-publii
 
@@ -91651,6 +92137,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `toit-toit.yml`
 - **URL**: https://github.com/toitlang/toit/releases/download/v2.0.0-alpha.199/toit-windows-x64-installer.exe
+
+#### tolgaugur-glowtray
+
+- **Source**: winget
+- **Name**: tolgaugur-glowtray
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `tolgaugur-glowtray.yml`
+- **URL**: https://github.com/Tolgaugur/GlowTray/releases/download/v1.4.0/Glowtray.exe
 
 #### tom94-tev
 
@@ -92775,7 +93270,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `tsduck-tsduck.yml`
-- **URL**: https://github.com/tsduck/tsduck/releases/download/v3.45-4798/TSDuck-Win64-3.45-4798.exe
+- **URL**: https://github.com/tsduck/tsduck/releases/download/v3.46-5001/TSDuck-Win64-3.46-5001.exe
 
 #### tseli485-mena-tuteur
 
@@ -93009,7 +93504,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `tvasilev-raindriver.yml`
-- **URL**: https://raincleaner.eu/download/driver/RainDriver-2.1.0-win10-11-x64.exe
+- **URL**: https://github.com/raincleaner/RainDriver/releases/download/v2.1.1/RainDriver-2.1.1-win10-11-x64.exe
 
 #### tvrename-tvrename
 
@@ -93306,7 +93801,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `ukpratik-kickfile.yml`
-- **URL**: https://github.com/ukpratik/kickfile/releases/download/v1.0.1/kickFile-windows-x64-setup.exe
+- **URL**: https://github.com/ukpratik/kickfile/releases/download/v1.0.2/kickFile-windows-x64-setup.exe
 
 #### ult1mat3-pcmanager
 
@@ -93343,6 +93838,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `ultra-ultra.yml`
 - **URL**: https://download.app.ultra.io/downloads-prod-ultraio/ultra_installer/1.0.0.4/ultra_installer.exe
+
+#### ultracopier-ultracopier
+
+- **Source**: winget
+- **Name**: ultracopier-ultracopier
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `ultracopier-ultracopier.yml`
+- **URL**: https://ultracopier.herman-brule.com/files/3.1.0.7/ultracopier-windows-x86_64-3.1.0.7-setup.exe
 
 #### ultrapico-expresso
 
@@ -93468,7 +93972,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `unifan-carton.yml`
-- **URL**: https://github.com/821869798/carton/releases/download/v0.6.2/carton-0.6.2-win-x64-Setup.exe
+- **URL**: https://github.com/821869798/carton/releases/download/v0.7.1/carton-0.7.1-win-x64-Setup.exe
 
 #### unifaun-unifaunonlineprinter
 
@@ -93882,7 +94386,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `urbackup-urbackup-server.yml`
-- **URL**: https://hndl.urbackup.org/Server/2.5.38/UrBackup%20Server%202.5.38.exe
+- **URL**: https://hndl.urbackup.org/Server/2.5.39/UrBackup%20Server%202.5.39.exe
 
 #### usamaejaz-peekwin
 
@@ -95241,7 +95745,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `voiden-voiden-beta.yml`
-- **URL**: https://voiden.md/api/download/beta/win32/x64/Voiden%20Setup%202.3.0-beta.4.exe
+- **URL**: https://voiden.md/api/download/beta/win32/x64/Voiden%20Setup%202.5.1-beta.1.exe
 
 #### voiden-voiden
 
@@ -95277,7 +95781,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `voidnullable-lific.yml`
-- **URL**: https://github.com/VoidNullable/lific/releases/download/v3.0.4/lific-windows-x86_64.exe
+- **URL**: https://github.com/VoidNullable/lific/releases/download/v3.0.5/lific-windows-x86_64.exe
 
 #### voidstar-filepilot
 
@@ -95358,7 +95862,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `voltius-voltius.yml`
-- **URL**: https://github.com/VoltiusApp/voltius/releases/download/v0.94.2/Voltius_0.94.2_x64-setup.exe
+- **URL**: https://github.com/VoltiusApp/voltius/releases/download/v0.95.0/Voltius_0.95.0_x64-setup.exe
 
 #### voltkraft-immichfolderwatch
 
@@ -95899,6 +96403,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `vulongvy-fixprinter.yml`
 - **URL**: https://github.com/vulongvy/fixprinter/releases/download/v12.0.3/Fixprinter_Setup_v12.0.3.exe
+
+#### vulpini-quadra
+
+- **Source**: winget
+- **Name**: vulpini-quadra
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `vulpini-quadra.yml`
+- **URL**: https://github.com/vulpini-br/quadra/releases/download/windows-v1.3.0/Quadra-x64.exe
 
 #### vup-vup
 
@@ -96843,7 +97356,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `wgtunnel-wgtunnel.yml`
-- **URL**: https://github.com/wgtunnel/desktop/releases/download/v2.8.0/wgtunnel-2.8.0-win-x64-nsis.exe
+- **URL**: https://github.com/wgtunnel/desktop/releases/download/v2.8.2/wgtunnel-2.8.2-win-x64-nsis.exe
 
 #### wharflab-tally
 
@@ -98229,7 +98742,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `wondershare-uniconverter-18.yml`
-- **URL**: https://download.wondershare.com/cbs_down/uniconverter_64bit_18.0.7_full14204.exe
+- **URL**: https://download.wondershare.com/cbs_down/uniconverter_64bit_18.0.9_full14204.exe
 
 #### wondershare-uniconverter-cn
 
@@ -98805,7 +99318,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `xevrion-hatchzip.yml`
-- **URL**: https://github.com/xevrion/hatchzip/releases/download/v0.1.14/HatchZip-x64-setup.exe
+- **URL**: https://github.com/xevrion/hatchzip/releases/download/v0.2.0/HatchZip-x64-setup.exe
 
 #### xfurqan0-nazar-tray
 
@@ -99184,6 +99697,15 @@ Total entries processed: 11276
 - **Version**: 
 - **File**: `xlightssequencer-xlights.yml`
 - **URL**: https://github.com/xLightsSequencer/xLights/releases/download/2026.22/xLights64_2026_22.exe
+
+#### xlollx-trackhop
+
+- **Source**: winget
+- **Name**: xlollx-trackhop
+- **Description**: Generated from WinGet repository
+- **Version**: 
+- **File**: `xlollx-trackhop.yml`
+- **URL**: https://github.com/xlollx/Trackhop/releases/download/server-v0.5.1/Trackhop-Desktop-v0.5.1-windows.msi
 
 #### xm4ddy-ofgb
 
@@ -99903,7 +100425,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `yetone-magpie-cli.yml`
-- **URL**: https://github.com/yetone/magpie/releases/download/v0.1.6465/magpie-cli-windows-amd64.exe
+- **URL**: https://github.com/yetone/magpie/releases/download/v0.1.6570/magpie-cli-windows-amd64.exe
 
 #### yetone-nextaitranslator
 
@@ -99939,7 +100461,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `yiays-autologout.yml`
-- **URL**: https://github.com/yiays/AutoLogout/releases/download/v1.1.0/AutoLogoutSetup-x64.exe
+- **URL**: https://github.com/yiays/AutoLogout/releases/download/v1.1.1/AutoLogoutSetup-x64.exe
 
 #### yichengwang-runner
 
@@ -100047,7 +100569,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `youzini-afk-varin.yml`
-- **URL**: https://github.com/Astrmira/Varin/releases/download/v0.9.63/Varin-0.9.63-win-x64.exe
+- **URL**: https://github.com/Astrmira/Varin/releases/download/v0.9.64/Varin-0.9.64-win-x64.exe
 
 #### yovancas-claudebarwin
 
@@ -100695,7 +101217,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `zenithw-desktop.yml`
-- **URL**: https://github.com/boranseasonnew/zenithw/releases/download/v5.0.0/Zenith-5.0.0-Windows-Setup.exe
+- **URL**: https://github.com/boranseasonnew/zenithw/releases/download/v5.1.0/Zenith-5.1.0-Windows-x64-Setup.exe
 
 #### zenogrid-lorelens
 
@@ -100758,7 +101280,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `zermelosoftwarebv-zermelodesktop.yml`
-- **URL**: https://downloads.zermelo.nl/programmas/zermelo64-26-12-0-setup.exe
+- **URL**: https://downloads.zermelo.nl/programmas/zermelo64-26-12-1-setup.exe
 
 #### zeroc-iceservices
 
@@ -100974,7 +101496,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `zhukunpenglinyutong-ccgui.yml`
-- **URL**: https://github.com/zhukunpenglinyutong/desktop-cc-gui/releases/download/v1.2.9/CC.GUI_1.2.9_x64-setup.exe
+- **URL**: https://github.com/zhukunpenglinyutong/desktop-cc-gui/releases/download/v1.3.0/CC.GUI_1.3.0_x64-setup.exe
 
 #### ziad-tcg
 
@@ -101028,7 +101550,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `zmgid-kivio.yml`
-- **URL**: https://github.com/kivio-app/kivio/releases/download/v4.0.7/Kivio.Desktop_4.0.7_x64-setup.exe
+- **URL**: https://github.com/kivio-app/kivio/releases/download/v4.0.8/Kivio.Desktop_4.0.8_x64-setup.exe
 
 #### zn0wii-satelite
 
@@ -101199,7 +101721,7 @@ Total entries processed: 11276
 - **Description**: Generated from WinGet repository
 - **Version**: 
 - **File**: `zoom-zoomrooms.yml`
-- **URL**: https://cdn.zoom.us/prod/7.2.6.8765/x64/zoomrooms-7.2.6.8765-x64.exe
+- **URL**: https://cdn.zoom.us/prod/7.2.7.8877/x64/zoomrooms-7.2.7.8877-x64.exe
 
 #### zophie-sticker
 

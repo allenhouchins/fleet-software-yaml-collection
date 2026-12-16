@@ -1,0 +1,10 @@
+url: https://api.flockbay.com/bootstrap/plan672/windows/stable-x86_64-v1/3.7.17/i-067ec444a9b8cd5ee16660702166688d69b368fe286119ad6bd4d1b4d97a52d3/Flockbay_3.7.17_x64-setup.exe
+automatic_install: false
+self_service: false
+categories: []
+install_script: '# TODO: Add install script for this EXE'
+uninstall_script: '# TODO: Add uninstall script for this EXE'
+
+# Categories are currently limited to Browsers, Communication, Developer tools, and Productivity.
+# This is a minimum version of this file. All configurable parameters can be seen at https://fleetdm.com/docs/rest-api/rest-api#parameters139
+# Note: Any exe requires an install script and uninstall script to be defined
