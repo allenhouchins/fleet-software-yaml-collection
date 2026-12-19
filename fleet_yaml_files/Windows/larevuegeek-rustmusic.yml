@@ -1,4 +1,4 @@
-url: https://rustmusic.dev/downloads/windows/nsis/RustMusic_0.3.0_x64-setup.exe
+url: https://github.com/larevuegeek/rustmusic-desktop/releases/download/v0.5.10/rustmusic_0.5.10_x64-setup.exe
 automatic_install: false
 self_service: false
 categories: []

@@ -1,4 +1,4 @@
-url: https://wire-app.wire.com/win/prod/Wire-Setup.exe
+url: https://github.com/wireapp/wire-desktop/releases/download/windows/3.47.5383/Wire-Setup.exe
 automatic_install: false
 self_service: false
 categories: []
