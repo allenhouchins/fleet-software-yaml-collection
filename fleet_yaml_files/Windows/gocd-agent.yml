@@ -1,4 +1,4 @@
-url: https://download.gocd.org/binaries/21.2.0-12498/win/go-agent-21.2.0-12498-jre-64bit-setup.exe
+url: https://download.gocd.org/binaries/26.2.0-23275/win/go-agent-26.2.0-23275-jre-64bit-setup.exe
 automatic_install: false
 self_service: false
 categories: []
