@@ -1,4 +1,4 @@
-url: https://github.com/Velocidex/velociraptor/releases/download/v0.7.1/velociraptor-v0.7.1-windows-amd64.msi
+url: https://github.com/Velocidex/velociraptor/releases/download/v0.77.6/velociraptor-v0.77.6-windows-amd64.msi
 automatic_install: false
 self_service: false
 categories: []
