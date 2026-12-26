@@ -1,11 +1,11 @@
 # Fleet YAML Files Update Metadata
 
 ## Last Update
-- **Timestamp**: 2026-12-26 12:14:06 UTC
-- **GitHub Actions Run**: https://github.com/allenhouchins/fleet-software-yaml-collection/actions/runs/51945809117
-- **Total Files Generated**: 11502
+- **Timestamp**: 2026-12-26 21:18:34 UTC
+- **GitHub Actions Run**: https://github.com/allenhouchins/fleet-software-yaml-collection/actions/runs/52009641422
+- **Total Files Generated**: 11501
 - **macOS Files**: 469
-- **Windows Files**: 11033
+- **Windows Files**: 11032
 
 ## Sources
 - **Homebrew Casks API** (macOS PKG files)
