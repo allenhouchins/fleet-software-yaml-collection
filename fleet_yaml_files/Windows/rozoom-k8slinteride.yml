@@ -1,0 +1,7 @@
+url: https://github.com/ceh13-community/rozoom/releases/download/app-v0.26.1/ROZOOM_K8s_Linter_IDE_0.26.1_x64_slim_en-US.msi
+automatic_install: false
+self_service: false
+categories: []
+
+# Categories are currently limited to Browsers, Communication, Developer tools, and Productivity.
+# This is a minimum version of this file. All configurable parameters can be seen at https://fleetdm.com/docs/rest-api/rest-api#parameters139
