@@ -1,0 +1,7 @@
+url: https://dl.geslar.app/vezar/releases/1.0.15/geslar-vezar-1.0.15-x64.msi
+automatic_install: false
+self_service: false
+categories: []
+
+# Categories are currently limited to Browsers, Communication, Developer tools, and Productivity.
+# This is a minimum version of this file. All configurable parameters can be seen at https://fleetdm.com/docs/rest-api/rest-api#parameters139
