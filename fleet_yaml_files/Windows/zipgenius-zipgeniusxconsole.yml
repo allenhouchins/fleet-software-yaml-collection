@@ -1,0 +1,7 @@
+url: https://github.com/zipgenius/zgx_console/releases/download/v10.0.3.271/zg-console-10.0.3.271-win-x64-user.msi
+automatic_install: false
+self_service: false
+categories: []
+
+# Categories are currently limited to Browsers, Communication, Developer tools, and Productivity.
+# This is a minimum version of this file. All configurable parameters can be seen at https://fleetdm.com/docs/rest-api/rest-api#parameters139
